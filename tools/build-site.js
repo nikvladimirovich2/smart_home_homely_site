@@ -136,6 +136,13 @@ const PAGES = {
     paths: Object.fromEntries(LANGS.map((l) => [l, `${langPrefix(l)}${PC.region.slug[l]}.html`])),
     seo: { title: PC.region.title, description: PC.region.description },
     render: renderRegion
+  },
+  guide: {
+    key: "guide",
+    navKey: null,
+    paths: Object.fromEntries(LANGS.map((l) => [l, `${langPrefix(l)}${PC.guide.slug[l]}.html`])),
+    seo: { title: PC.guide.title, description: PC.guide.description },
+    render: renderGuide
   }
 };
 
@@ -266,6 +273,7 @@ function footer(ctx) {
           <li><a href="${pageLink(ctx, PAGES.pricing)}">${ctx.tx(UI.nav.pricing)}</a></li>
           <li><a href="${pageLink(ctx, PAGES.automations)}">${ctx.tx(UI.nav.automations)}</a></li>
           <li><a href="${pageLink(ctx, PAGES.faq)}">${ctx.tx(UI.nav.faq)}</a></li>
+          <li><a href="${pageLink(ctx, PAGES.guide)}">${ctx.tx(UI.guide.footerLink)}</a></li>
           <li><a href="${pageLink(ctx, PAGES.region)}">${ctx.tx(UI.region.footerLink)}</a></li>
         </ul>
       </div>
@@ -634,6 +642,17 @@ function renderHome(ctx) {
   <section class="section-sm container">
     <div class="region-teaser glass reveal">
       <div>
+        <div class="eyebrow">${ctx.tx(UI.guide.eyebrow)}</div>
+        <h2>${ctx.tx(UI.guide.homeTitle)}</h2>
+        <p>${ctx.tx(UI.guide.homeLead)}</p>
+      </div>
+      <a class="btn btn-ghost" href="${pageLink(ctx, PAGES.guide)}">${ctx.tx(UI.guide.homeCta)} ${icon("arrowRight")}</a>
+    </div>
+  </section>
+
+  <section class="section-sm container">
+    <div class="region-teaser glass reveal">
+      <div>
         <div class="eyebrow">${ctx.tx(UI.region.homeEyebrow)}</div>
         <h2>${ctx.tx(UI.region.homeTitle)}</h2>
         <p>${ctx.tx(UI.region.homeLead)}</p>
@@ -991,6 +1010,82 @@ function renderRegion(ctx) {
     </div>
   </section>
 ${ctaBand(ctx, "email")}
+${followCard(ctx, "leadDefault")}`;
+}
+
+function renderGuide(ctx) {
+  const g = PC.guide;
+  const c = g.compare;
+  const list = (items, ico, cls) => `<ul class="check-list ${cls}">
+            ${ctx.t(items).map((i) => `<li>${icon(ico)}<span>${esc(i)}</span></li>`).join("\n            ")}
+          </ul>`;
+  const head = ctx.t(c.tableHead).map((h) => `<th scope="col">${esc(h)}</th>`).join("");
+  const rows = c.rows.map((r) => `
+          <tr><th scope="row">${ctx.tx(r.c)}</th><td>${ctx.tx(r.ha)}</td><td>${ctx.tx(r.cloud)}</td></tr>`).join("");
+
+  return `${pageHero(ctx, {
+    eyebrow: ctx.tx(UI.guide.eyebrow),
+    title: ctx.tx(g.h1),
+    lead: ctx.tx(g.intro),
+    after: `
+    <div class="hero-cta" style="margin:28px 0 0;">
+      <a href="${pageLink(ctx, PAGES.contacts)}" class="btn btn-primary">${ctx.tx(UI.hero.ctaPrimary)}</a>
+    </div>`
+  })}
+
+  <section class="section container" style="padding-top:0;">
+    <div class="service-layout">
+      <div class="prose">${proseSections(ctx, g.sections)}
+      </div>
+      <aside class="service-aside">
+        <div class="aside-card glass">
+          <h2 class="aside-title">${ctx.tx(g.summaryTitle)}</h2>
+          ${list(g.summary, "check", "")}
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section container">
+    <div class="section-head">
+      <div class="eyebrow">${ctx.tx(c.eyebrow)}</div>
+      <h2>${ctx.tx(c.title)}</h2>
+      <p>${ctx.tx(c.lead)}</p>
+    </div>
+    <div class="grid grid-2">
+      <div class="aside-card glass reveal">
+        <h3 class="aside-title">${ctx.tx(c.prosTitle)}</h3>
+          ${list(c.pros, "check", "pros-list")}
+      </div>
+      <div class="aside-card glass reveal">
+        <h3 class="aside-title">${ctx.tx(c.consTitle)}</h3>
+          ${list(c.cons, "x", "cons-list")}
+      </div>
+    </div>
+    <div class="prose" style="margin-top:32px;">
+      <p>${ctx.tx(c.cloudNote)}</p>
+    </div>
+    <h3 class="table-title">${ctx.tx(c.tableTitle)}</h3>
+    <div class="table-wrap">
+      <table class="compare-table">
+        <thead><tr>${head}</tr></thead>
+        <tbody>${rows}
+        </tbody>
+      </table>
+    </div>
+    <div class="prose" style="margin-top:24px;">
+      <p>${ctx.tx(c.closing)}</p>
+    </div>
+  </section>
+
+  <section class="section-sm container">
+    <div class="section-head">
+      <h2>${ctx.tx(UI.guide.faqTitle)}</h2>
+    </div>
+    <div style="max-width:820px;">${faqItems(ctx, g.faq)}
+    </div>
+  </section>
+${ctaBand(ctx, "pricing")}
 ${followCard(ctx, "leadDefault")}`;
 }
 

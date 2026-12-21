@@ -903,5 +903,197 @@ const PAGES_CONTENT = {
         }
       }
     ]
+  },
+
+  // ---------------------------------------------------------
+  // ЧТО ТАКОЕ УМНЫЙ ДОМ / HOME ASSISTANT (информационная страница)
+  // ---------------------------------------------------------
+  guide: {
+    slug: { sr: "sta-je-pametna-kuca", en: "what-is-a-smart-home" },
+    title: {
+      sr: "Šta je pametna kuća i Home Assistant — prednosti i mane | Homely",
+      en: "What is a smart home and Home Assistant — pros and cons vs cloud | Homely"
+    },
+    description: {
+      sr: "Šta je pametna kuća, čemu služi i šta je Home Assistant. Iskren pregled prednosti i mana lokalnog sistema u poređenju sa oblak servisima.",
+      en: "What a smart home is, what it's for and what Home Assistant is. An honest look at the pros and cons of a local system compared with cloud services."
+    },
+    h1: {
+      sr: "Šta je pametna kuća i zašto Home Assistant",
+      en: "What is a smart home, and why Home Assistant"
+    },
+    intro: {
+      sr: "Kratak i iskren vodič: šta pametna kuća zapravo jeste, čemu služi, šta je Home Assistant i u čemu je lokalni sistem bolji — a u čemu lošiji — od oblak servisa proizvođača.",
+      en: "A short, honest guide: what a smart home actually is, what it's for, what Home Assistant is, and where a local system is better — and worse — than manufacturers' cloud services."
+    },
+    sections: [
+      {
+        h: { sr: "Šta je pametna kuća", en: "What is a smart home" },
+        p: {
+          sr: [
+            "Pametna kuća je dom u kome uređaji — svetla, grejanje, brave, kamere, senzori, roletne, utičnice — nisu odvojeni, već su povezani u jedan sistem i mogu da rade zajedno. Umesto da svaki uređaj ima svoj prekidač ili svoju aplikaciju, jedan „mozak“ zna šta se u kući dešava i reaguje na to.",
+            "Razlika između „pametnog uređaja“ i „pametne kuće“ je važna. Sijalica koju palite iz telefona je pametan uređaj. Pametna kuća je kada se svetlo u hodniku samo upali noću kada senzor registruje pokret, a grejanje se smanji kada svi napuste stan."
+          ],
+          en: [
+            "A smart home is a home where devices — lights, heating, locks, cameras, sensors, blinds, sockets — aren't separate, but connected into one system and able to work together. Instead of every device having its own switch or its own app, a single “brain” knows what's happening in the house and reacts to it.",
+            "The difference between a “smart device” and a “smart home” matters. A bulb you switch on from your phone is a smart device. A smart home is when the hallway light comes on by itself at night when a sensor detects motion, and the heating turns down when everyone has left."
+          ]
+        }
+      },
+      {
+        h: { sr: "Čemu služi pametna kuća", en: "What a smart home is for" },
+        p: {
+          sr: [
+            "Komfor: svetla, roletne i klima rade po scenarijima (jutro, film, noć) bez ručnog upravljanja, a sve je dostupno iz jedne aplikacije ili sa običnog zidnog prekidača.",
+            "Ušteda: grejanje i klima rade po rasporedu i prisustvu ljudi, prozori otvoreni usred zime se prijavljuju, a potrošnja struje se prati i vidi se šta je troši najviše.",
+            "Bezbednost: video nadzor, senzori pokreta i otvaranja vrata, detektori dima i curenja vode. Najveća vrednost je upozorenje na vreme — poruka na telefon pre nego što voda dođe do komšije ispod.",
+            "Kontrola na daljinu: provera da li su vrata zaključana, upravljanje grejanjem pre povratka sa puta i režim odsustva koji simulira da je neko kod kuće."
+          ],
+          en: [
+            "Comfort: lights, blinds and air conditioning follow scenes (morning, movie, night) without manual control, and everything is available from one app or from an ordinary wall switch.",
+            "Savings: heating and A/C follow a schedule and who is actually home, a window left open in winter gets reported, and electricity use is tracked so you can see what consumes the most.",
+            "Safety: CCTV, motion and door sensors, smoke and water-leak detectors. The biggest value is an early warning — a phone alert before the water reaches your downstairs neighbour.",
+            "Remote control: checking that the door is locked, adjusting the heating before you get back from a trip, and an away mode that makes the house look occupied."
+          ]
+        }
+      },
+      {
+        h: { sr: "Šta je Home Assistant", en: "What is Home Assistant" },
+        p: {
+          sr: [
+            "Home Assistant je besplatan sistem otvorenog koda za upravljanje pametnom kućom. Radi na malom računaru u vašem domu (na primer mini PC-ju ili Raspberry Pi-ju) i povezuje uređaje različitih proizvođača u jedan sistem sa jednom aplikacijom i jednim skupom automatizacija. Razvija ga velika međunarodna zajednica, a projekat pripada neprofitnoj fondaciji Open Home Foundation.",
+            "Podržava hiljade uređaja i više od dve hiljade integracija: Zigbee i Matter uređaje, Wi-Fi uređaje, kamere, pametne brave, klime, solarne invertere i mnogo toga drugog. Zbog toga ne morate da birate jednog proizvođača — uređaje biramo prema potrebi i ceni, a ne prema tome koja ih aplikacija podržava.",
+            "Automatizacije se izvršavaju lokalno, na samom uređaju u vašoj kući. Internet je potreban za daljinski pristup i vremensku prognozu, ali ne i da bi se svetlo upalilo."
+          ],
+          en: [
+            "Home Assistant is a free, open-source smart home platform. It runs on a small computer in your home (for example a mini PC or a Raspberry Pi) and ties devices from different manufacturers into one system with one app and one set of automations. It's developed by a large international community, and the project is owned by the non-profit Open Home Foundation.",
+            "It supports thousands of devices and more than two thousand integrations: Zigbee and Matter devices, Wi-Fi devices, cameras, smart locks, air conditioners, solar inverters and much more. That means you don't have to pick one manufacturer — we choose devices by need and price, not by which app happens to support them.",
+            "Automations are executed locally, on the box in your house. The internet is needed for remote access and weather forecasts, but not for a light to switch on."
+          ]
+        }
+      },
+      {
+        h: { sr: "Kada oblak ima smisla, a kada ne", en: "When the cloud makes sense, and when it doesn't" },
+        p: {
+          sr: [
+            "Oblak servisi proizvođača (aplikacije poput Tuya Smart ili Mi Home, Google Home, Alexa) su dobar izbor za nekoliko uređaja: ugradnja traje deset minuta, ništa se ne održava, a za osnovne scenarije to je sasvim dovoljno.",
+            "Problemi počinju kada uređaja ima više, kada su od različitih proizvođača ili kada sistem treba da radi pouzdano godinama. Tada zavisite od tuđih servera: ako proizvođač promeni uslove, uvede pretplatu ili ugasi servis, uređaji koje ste platili prestaju da rade onako kako ste ih kupili."
+          ],
+          en: [
+            "Manufacturers' cloud services (apps such as Tuya Smart or Mi Home, Google Home, Alexa) are a good choice for a handful of devices: setup takes ten minutes, there's nothing to maintain, and for basic scenarios that's plenty.",
+            "The problems start when there are more devices, when they come from different manufacturers, or when the system needs to work reliably for years. Then you depend on someone else's servers: if the manufacturer changes the terms, introduces a subscription or shuts the service down, the devices you paid for stop working the way you bought them."
+          ]
+        }
+      }
+    ],
+    summaryTitle: { sr: "Ukratko", en: "In short" },
+    summary: {
+      sr: [
+        "Pametna kuća = uređaji povezani u jedan sistem koji sam reaguje.",
+        "Služi za komfor, uštedu, bezbednost i kontrolu na daljinu.",
+        "Home Assistant je besplatan sistem otvorenog koda koji radi lokalno u vašoj kući.",
+        "Lokalni sistem je pouzdaniji i privatniji, ali traži stručnu postavku i održavanje."
+      ],
+      en: [
+        "Smart home = devices connected into one system that reacts on its own.",
+        "It's for comfort, savings, safety and remote control.",
+        "Home Assistant is a free, open-source system that runs locally in your home.",
+        "A local system is more reliable and more private, but needs expert setup and maintenance."
+      ]
+    },
+    compare: {
+      eyebrow: { sr: "Poređenje", en: "Comparison" },
+      title: { sr: "Home Assistant ili oblak servisi proizvođača", en: "Home Assistant vs manufacturers' cloud services" },
+      lead: {
+        sr: "Nijedno rešenje nije savršeno. Evo šta dobijate i šta plaćate u oba slučaja.",
+        en: "Neither approach is perfect. Here's what you gain and what you pay in each case."
+      },
+      prosTitle: { sr: "Prednosti Home Assistant-a", en: "Home Assistant advantages" },
+      pros: {
+        sr: [
+          "Radi i bez interneta — automatizacije se izvršavaju u vašoj kući.",
+          "Podaci i snimci kamera ostaju kod vas, a ne na tuđim serverima.",
+          "Nema obaveznih pretplata ni naknada po uređaju.",
+          "Jedan sistem za uređaje različitih proizvođača, bez vezivanja za jednu aplikaciju.",
+          "Brz odziv — komanda ne putuje preko servera u drugoj državi.",
+          "Neuporedivo fleksibilnije automatizacije nego u aplikacijama proizvođača.",
+          "Otvoreni kod: sistem ne nestaje kada neka firma promeni poslovni model."
+        ],
+        en: [
+          "Works without the internet — automations run inside your house.",
+          "Your data and camera footage stay with you, not on someone else's servers.",
+          "No mandatory subscriptions or per-device fees.",
+          "One system for devices from different manufacturers, with no lock-in to a single app.",
+          "Fast response — a command doesn't travel through a server in another country.",
+          "Far more flexible automations than manufacturers' apps allow.",
+          "Open source: the system doesn't disappear when a company changes its business model."
+        ]
+      },
+      consTitle: { sr: "Nedostaci Home Assistant-a", en: "Home Assistant drawbacks" },
+      cons: {
+        sr: [
+          "Početna postavka je složenija — potrebno je znanje ili stručnjak.",
+          "Vi ste odgovorni za sistem: ažuriranja, rezervne kopije i hardver.",
+          "Potreban je poseban uređaj (mini PC ili Raspberry Pi) koji radi non-stop.",
+          "Daljinski pristup treba podesiti (VPN, ili plaćena opcija Home Assistant Cloud).",
+          "Ažuriranja povremeno menjaju ponašanje pojedinih integracija.",
+          "Glasovni asistenti i neke „fensi“ funkcije proizvođača rade slabije ili traže dodatno podešavanje."
+        ],
+        en: [
+          "Initial setup is more involved — it takes knowledge or a specialist.",
+          "You're responsible for the system: updates, backups and hardware.",
+          "It needs a dedicated device (mini PC or Raspberry Pi) running around the clock.",
+          "Remote access has to be set up (a VPN, or the paid Home Assistant Cloud option).",
+          "Updates occasionally change the behaviour of individual integrations.",
+          "Voice assistants and some manufacturer-specific features work less well or need extra configuration."
+        ]
+      },
+      cloudNote: {
+        sr: "Oblak servisi su, naravno, jednostavniji za početak: nema dodatnog uređaja, nema održavanja, a aplikacija proizvođača je obično uglađena. Njihove slabosti su zavisnost od interneta i servera proizvođača, mogućnost da funkcije postanu plaćene ili da servis bude ugašen, privatnost podataka i slaba saradnja između različitih brendova.",
+        en: "Cloud services are, of course, easier to start with: no extra device, no maintenance, and the manufacturer's app is usually polished. Their weaknesses are dependence on the internet and the manufacturer's servers, the chance that features become paid or the service is shut down, data privacy, and poor cooperation between different brands."
+      },
+      tableTitle: { sr: "Pregled po kriterijumima", en: "Side by side" },
+      tableHead: {
+        sr: ["Kriterijum", "Home Assistant (lokalno)", "Oblak proizvođača"],
+        en: ["Criterion", "Home Assistant (local)", "Manufacturer cloud"]
+      },
+      rows: [
+        { c: { sr: "Rad bez interneta", en: "Works offline" }, ha: { sr: "Da", en: "Yes" }, cloud: { sr: "Često ne", en: "Often not" } },
+        { c: { sr: "Privatnost podataka", en: "Data privacy" }, ha: { sr: "Podaci kod vas", en: "Data stays with you" }, cloud: { sr: "Podaci na serverima proizvođača", en: "Data on the vendor's servers" } },
+        { c: { sr: "Pretplata", en: "Subscription" }, ha: { sr: "Nije obavezna", en: "Not required" }, cloud: { sr: "Moguća, uslovi se mogu menjati", en: "Possible, terms can change" } },
+        { c: { sr: "Uređaji različitih brendova", en: "Mixed brands" }, ha: { sr: "Jedan sistem", en: "One system" }, cloud: { sr: "Svaki brend ima svoju aplikaciju", en: "Each brand has its own app" } },
+        { c: { sr: "Fleksibilnost automatizacija", en: "Automation flexibility" }, ha: { sr: "Veoma velika", en: "Very high" }, cloud: { sr: "Ograničena aplikacijom", en: "Limited by the app" } },
+        { c: { sr: "Početna postavka", en: "Initial setup" }, ha: { sr: "Zahteva stručnost", en: "Needs expertise" }, cloud: { sr: "Jednostavna", en: "Simple" } },
+        { c: { sr: "Održavanje", en: "Maintenance" }, ha: { sr: "Ažuriranja i rezervne kopije", en: "Updates and backups" }, cloud: { sr: "Radi proizvođač", en: "Handled by the vendor" } },
+        { c: { sr: "Dugovečnost", en: "Longevity" }, ha: { sr: "Ne zavisi od jedne firme", en: "Doesn't depend on one company" }, cloud: { sr: "Zavisi od odluke proizvođača", en: "Depends on the vendor's decisions" } }
+      ],
+      closing: {
+        sr: "Zato većinu našeg posla čini upravo ono što je Home Assistant-ov slabiji deo: mi radimo početnu postavku i kasnije održavanje, a vi dobijate sistem koji radi lokalno i bez brige o ažuriranjima.",
+        en: "That's why most of our work is exactly Home Assistant's weaker side: we do the initial setup and the ongoing maintenance, and you get a system that runs locally without worrying about updates."
+      }
+    },
+    faq: [
+      {
+        q: { sr: "Da li mi je potreban stalni internet za pametnu kuću?", en: "Do I need a constant internet connection for a smart home?" },
+        a: {
+          sr: "Sa Home Assistant-om ne. Svetla, grejanje, senzori i alarmi rade lokalno. Internet je potreban samo za funkcije kao što su daljinski pristup i vremenska prognoza.",
+          en: "Not with Home Assistant. Lights, heating, sensors and alarms run locally. The internet is only needed for things like remote access and weather forecasts."
+        }
+      },
+      {
+        q: { sr: "Da li je Home Assistant besplatan?", en: "Is Home Assistant free?" },
+        a: {
+          sr: "Softver je besplatan i otvorenog koda. Plaćate uređaj na kome radi i, ako želite, opcionalni Home Assistant Cloud za jednostavan daljinski pristup. Naš rad na postavci i održavanju se naplaćuje prema cenovniku.",
+          en: "The software is free and open source. You pay for the device it runs on and, optionally, for Home Assistant Cloud for easy remote access. Our setup and maintenance work is billed according to the price list."
+        }
+      },
+      {
+        q: { sr: "Može li da se zadrži postojeća oprema?", en: "Can I keep my existing devices?" },
+        a: {
+          sr: "Najčešće da. Zbog velikog broja integracija većina pametnih uređaja se uključuje u isti sistem. Pre ponude proverimo šta već imate i šta od toga ima smisla zadržati.",
+          en: "Most of the time, yes. Thanks to the large number of integrations, most smart devices can be added to the same system. Before quoting, we check what you already have and what's worth keeping."
+        }
+      }
+    ]
   }
 };

@@ -85,6 +85,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://homely-smart.netlify.app/pametna-kuca-nis.html"/>
   </url>
   <url>
+    <loc>https://homely-smart.netlify.app/sta-je-pametna-kuca.html</loc>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://homely-smart.netlify.app/sta-je-pametna-kuca.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://homely-smart.netlify.app/en/what-is-a-smart-home.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://homely-smart.netlify.app/sta-je-pametna-kuca.html"/>
+  </url>
+  <url>
+    <loc>https://homely-smart.netlify.app/en/what-is-a-smart-home.html</loc>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://homely-smart.netlify.app/sta-je-pametna-kuca.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://homely-smart.netlify.app/en/what-is-a-smart-home.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://homely-smart.netlify.app/sta-je-pametna-kuca.html"/>
+  </url>
+  <url>
     <loc>https://homely-smart.netlify.app/services/pametno-osvetljenje.html</loc>
     <xhtml:link rel="alternate" hreflang="sr" href="https://homely-smart.netlify.app/services/pametno-osvetljenje.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://homely-smart.netlify.app/en/services/smart-lighting.html"/>

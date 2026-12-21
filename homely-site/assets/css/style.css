@@ -525,6 +525,17 @@ footer{ border-top:1px solid var(--border); padding:64px 0 32px; margin-top:60px
 .region-teaser p{ max-width:60ch; }
 .region-teaser .btn svg{ width:16px; height:16px; }
 
+/* ---------- Guide: pros/cons + comparison table ---------- */
+.cons-list svg{ color:#e5675f; }
+.table-title{ margin:40px 0 16px; }
+.table-wrap{ overflow-x:auto; border:1px solid var(--border); border-radius:14px; }
+.compare-table{ width:100%; border-collapse:collapse; font-size:.92rem; min-width:560px; }
+.compare-table th, .compare-table td{ padding:14px 18px; text-align:left; border-bottom:1px solid var(--border); vertical-align:top; color:var(--text-muted); }
+.compare-table thead th{ color:var(--text); font-weight:600; background:var(--surface); }
+.compare-table tbody th{ color:var(--text); font-weight:500; }
+.compare-table tbody tr:last-child th, .compare-table tbody tr:last-child td{ border-bottom:0; }
+.compare-table td:nth-child(2){ color:var(--text); }
+
 /* ---------- Skeleton / lazy image ---------- */
 img[loading="lazy"]{ background:var(--surface); }
 

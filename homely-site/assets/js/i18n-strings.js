@@ -164,6 +164,14 @@ const UI_STRINGS = {
     servicesTitle: { en: "Services in Niš", sr: "Usluge u Nišu" },
     footerLink: { en: "Smart home Niš", sr: "Pametna kuća Niš" }
   },
+  guide: {
+    eyebrow: { en: "Smart home guide", sr: "Vodič kroz pametnu kuću" },
+    homeTitle: { en: "What is a smart home, and why Home Assistant?", sr: "Šta je pametna kuća i zašto Home Assistant?" },
+    homeLead: { en: "What a smart home is for, what Home Assistant is, and an honest comparison of a local system with manufacturers' cloud services.", sr: "Čemu služi pametna kuća, šta je Home Assistant i iskreno poređenje lokalnog sistema sa oblak servisima proizvođača." },
+    homeCta: { en: "Read the guide", sr: "Pročitajte vodič" },
+    footerLink: { en: "What is a smart home", sr: "Šta je pametna kuća" },
+    faqTitle: { en: "Frequently asked questions", sr: "Česta pitanja" }
+  },
   common: {
     backToTop: { en: "Back to top", sr: "Nazad na vrh" },
     skipToContent: { en: "Skip to content", sr: "Preskoči na sadržaj" },
