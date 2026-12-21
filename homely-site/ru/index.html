@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Умный дом и видеонаблюдение в Нише и Сербии | Homely</title>
+<meta name="description" content="Установка умного дома и видеонаблюдения в Нише и по всей Сербии: умное освещение, камеры, отопление и замки на базе Home Assistant. Работает без интернета, без обязательных подписок.">
+<meta name="robots" content="index, follow">
+<meta name="google-site-verification" content="7iob2t19lpfKmrOElSlKmvdwsWTPRnaEz8b1yM8SKlc">
+<link rel="canonical" href="https://homely-smart.netlify.app/ru/">
+<link rel="alternate" hreflang="sr" href="https://homely-smart.netlify.app/">
+<link rel="alternate" hreflang="en" href="https://homely-smart.netlify.app/en/">
+<link rel="alternate" hreflang="ru" href="https://homely-smart.netlify.app/ru/">
+<link rel="alternate" hreflang="x-default" href="https://homely-smart.netlify.app/">
+<meta property="og:url" content="https://homely-smart.netlify.app/ru/">
+<meta name="theme-color" content="#0A0D12">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Homely">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:locale:alternate" content="sr_RS">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:title" content="Умный дом и видеонаблюдение в Нише и Сербии | Homely">
+<meta property="og:description" content="Установка умного дома и видеонаблюдения в Нише и по всей Сербии: умное освещение, камеры, отопление и замки на базе Home Assistant. Работает без интернета, без обязательных подписок.">
+<meta property="og:image" content="https://homely-smart.netlify.app/assets/img/og-cover.svg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg">
+<link rel="apple-touch-icon" href="../assets/icons/favicon.svg">
+<link rel="stylesheet" href="../assets/css/style.css">
+<script>(function(d){var r=d.documentElement,t="dark";r.classList.add("js");try{t=localStorage.getItem("homely_theme")||t}catch(e){}r.setAttribute("data-theme",t)})(document);</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "HomeAndConstructionBusiness",
+      "@id": "https://homely-smart.netlify.app/#business",
+      "name": "Homely",
+      "url": "https://homely-smart.netlify.app/",
+      "email": "nikvladimirovich2@gmail.com",
+      "description": "Проектируем, устанавливаем и обслуживаем локальные системы умного дома и видеонаблюдения для домов и бизнеса по всей Сербии — на открытых стандартах вроде Home Assistant, без привязки к облаку одного производителя.",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Niš",
+        "addressCountry": "RS"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Niš"
+        },
+        {
+          "@type": "Country",
+          "name": "Serbia"
+        }
+      ],
+      "sameAs": [
+        "https://www.instagram.com/engineersmarthome?exln=YjV6dHF2bTl1ZHJ0",
+        "https://fb.me/g/kBNzn8M65/JlnvYZSd?ref=share",
+        "https://t.me/smarthome_soul"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://homely-smart.netlify.app/ru/#webpage",
+      "url": "https://homely-smart.netlify.app/ru/",
+      "name": "Умный дом и видеонаблюдение в Нише и Сербии | Homely",
+      "description": "Установка умного дома и видеонаблюдения в Нише и по всей Сербии: умное освещение, камеры, отопление и замки на базе Home Assistant. Работает без интернета, без обязательных подписок.",
+      "inLanguage": "ru",
+      "about": {
+        "@id": "https://homely-smart.netlify.app/#business"
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body data-page="index">
+
+<a class="skip-link" href="#main" style="position:absolute;left:-999px;">Перейти к содержимому</a>
+
+<header class="navbar">
+  <div class="container nav-inner">
+    <a href="../ru/" class="brand">
+      <span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="M3 11.5 12 4l9 7.5"/><path d="M5 10v9a1 1 0 0 0 1 1h4v-6h4v6h4a1 1 0 0 0 1-1v-9"/></svg></span>
+      <span>Homely</span>
+    </a>
+    <nav class="nav-links">
+      <a href="../ru/" class="active" aria-current="page">Главная</a>
+      <a href="../ru/services.html">Услуги</a>
+      <a href="../ru/pricing.html">Цены</a>
+      <a href="../ru/automations.html">Автоматизации</a>
+      <a href="../ru/faq.html">Вопросы и ответы</a>
+      <a href="../ru/contacts.html">Контакты</a>
+      <a href="../ru/contacts.html" class="nav-cta-mobile">Получить расчёт</a>
+    </nav>
+    <div class="nav-actions">
+      <div class="lang-switch" role="group" aria-label="Язык"><a href="../" hreflang="sr" lang="sr">SR</a><a href="../en/" hreflang="en" lang="en">EN</a><a href="../ru/" hreflang="ru" lang="ru" class="active" aria-current="true">RU</a></div>
+      <a class="icon-btn nav-social" href="https://www.instagram.com/engineersmarthome?exln=YjV6dHF2bTl1ZHJ0" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1"/></svg></a>
+      <a class="icon-btn nav-social" href="https://t.me/smarthome_soul" target="_blank" rel="noopener" aria-label="Telegram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="m3 11.5 17-7-3 15-6-4.3-2.7 2.6-.6-4.3Z"/><path d="m8 13.7 9-7.4"/></svg></a>
+      <button class="icon-btn" data-theme-toggle type="button" aria-label="Сменить тему"><span class="theme-ico theme-ico-sun"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M4.6 4.6l1.7 1.7M17.7 17.7l1.7 1.7M2.5 12h2.4M19.1 12h2.4M4.6 19.4l1.7-1.7M17.7 6.3l1.7-1.7"/></svg></span><span class="theme-ico theme-ico-moon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5Z"/></svg></span></button>
+      <a href="../ru/contacts.html" class="btn btn-primary btn-sm">Получить расчёт</a>
+      <button class="icon-btn nav-toggle" type="button" aria-label="Меню"><span class="hamburger"><span></span><span></span><span></span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-grid"></div>
+    <div class="container hero-content">
+      <div>
+        <div class="hero-eyebrow">
+          <span class="pulse-dot"></span>
+          <span class="eyebrow" style="margin:0;">Локальная интеграция умного дома</span>
+        </div>
+        <h1>Ваш дом, тихо автоматизированный</h1>
+        <p class="hero-lead">Проектируем, устанавливаем и обслуживаем локальные системы умного дома и видеонаблюдения для домов и бизнеса по всей Сербии — на открытых стандартах вроде Home Assistant, без привязки к облаку одного производителя.</p>
+        <div class="hero-cta">
+          <a href="../ru/contacts.html" class="btn btn-primary">Получить бесплатную консультацию</a>
+          <a href="../ru/automations.html" class="btn btn-ghost">Посмотреть примеры автоматизации</a>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat"><b>Home Assistant</b><span>Мозг — автоматизация и управление</span></div>
+          <div class="hero-stat"><b>Zigbee</b><span>Нервная система — датчики и устройства</span></div>
+          <div class="hero-stat"><b>Frigate</b><span>Глаза — умная защита</span></div>
+        </div>
+      </div>
+      <div class="flow-card glass">
+        <div class="flow-card-title">
+          <span>Автоматизация в работе</span>
+          <span style="color:var(--accent);">Работает локально</span>
+        </div>
+        <div class="flow-chain">
+          
+          <div class="flow-node active">
+            <div class="node-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="M3 17c3-1 5-1 7 0s5 1 7 0"/><path d="M5 12c3-1.2 5-1.2 7 0s5 1.2 7 0"/><circle cx="12" cy="6" r="2.4"/></svg></div>
+            <div>
+              <div class="node-label">Обнаружено движение</div>
+              <div class="node-sub">только что</div>
+            </div>
+          </div>
+          <div class="flow-connector"></div>
+          <div class="flow-node">
+            <div class="node-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.3 1 2.3h6c0-1 .4-1.8 1-2.3A7 7 0 0 0 12 2Z"/></svg></div>
+            <div>
+              <div class="node-label">Свет на крыльце включён</div>
+              <div class="node-sub"></div>
+            </div>
+          </div>
+          <div class="flow-connector"></div>
+          <div class="flow-node">
+            <div class="node-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="M3 8a2 2 0 0 1 2-2h1.5l1-1.5h5l1 1.5H19a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/><circle cx="12" cy="13" r="3.5"/></svg></div>
+            <div>
+              <div class="node-label">Камера пишет</div>
+              <div class="node-sub"></div>
+            </div>
+          </div>
+          <div class="flow-connector"></div>
+          <div class="flow-node">
+            <div class="node-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="M6 9a6 6 0 0 1 12 0c0 4 1.5 5.5 1.5 5.5H4.5S6 13 6 9Z"/><path d="M10 18a2 2 0 0 0 4 0"/></svg></div>
+            <div>
+              <div class="node-label">Push-уведомление</div>
+              <div class="node-sub"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="brand-strip">
+    <div class="container" style="margin-bottom:14px;">
+      <span class="mono" style="font-size:.78rem;color:var(--text-faint);">Работаем с оборудованием, которому вы доверяете</span>
+    </div>
+    <div class="brand-track"><span>Home Assistant</span><span>Shelly</span><span>Aqara</span><span>Sonoff</span><span>Hikvision</span><span>Dahua</span><span>Reolink</span><span>Ubiquiti</span><span>Xiaomi</span><span>Zigbee2MQTT</span><span aria-hidden="true">Home Assistant</span><span aria-hidden="true">Shelly</span><span aria-hidden="true">Aqara</span><span aria-hidden="true">Sonoff</span><span aria-hidden="true">Hikvision</span><span aria-hidden="true">Dahua</span><span aria-hidden="true">Reolink</span><span aria-hidden="true">Ubiquiti</span><span aria-hidden="true">Xiaomi</span><span aria-hidden="true">Zigbee2MQTT</span></div>
+  </div>
+
+  <section class="section container">
+    <div class="section-head">
+      <div class="eyebrow">Чем мы занимаемся</div>
+      <h2>Всё, что нужно вашему дому, — в одной системе</h2>
+      <p>Мы проектируем каждую систему под ваш объект, затем устанавливаем, настраиваем и сопровождаем её — никаких типовых шаблонов.</p>
+    </div>
+    <div class="grid grid-4">
+      <a class="service-card glass reveal" href="../ru/services/umnoe-osveshchenie.html">
+        <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.3 1 2.3h6c0-1 .4-1.8 1-2.3A7 7 0 0 0 12 2Z"/></svg></div>
+        <h3>Умное освещение</h3>
+        <p>Сценарное освещение с датчиками движения для каждой комнаты, лестницы и уличной территории.</p>
+        <span class="more">Подробнее <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="M5 12h14"/><path d="m13 5 7 7-7 7"/></svg></span>
+      </a>
+      <a class="service-card glass reveal" href="../ru/services/videonablyudenie.html">
+        <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="M3 8a2 2 0 0 1 2-2h1.5l1-1.5h5l1 1.5H19a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/><circle cx="12" cy="13" r="3.5"/></svg></div>
+        <h3>Видеонаблюдение</h3>
+        <p>Системы камер с локальной записью, зонами движения, ночным видением и доступом с телефона.</p>
+        <span class="more">Подробнее <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="M5 12h14"/><path d="m13 5 7 7-7 7"/></svg></span>
+      </a>
+      <a class="service-card glass reveal" href="../ru/services/umnoe-otoplenie-i-klimat.html">
+        <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="M14 14.76V4a2 2 0 0 0-4 0v10.76a4 4 0 1 0 4 0Z"/></svg></div>
+        <h3>Климат-контроль</h3>
+        <p>Автоматическое отопление, охлаждение и вентиляция по присутствию, погоде и расписанию.</p>
+        <span class="more">Подробнее <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="M5 12h14"/><path d="m13 5 7 7-7 7"/></svg></span>
+      </a>
+      <a class="service-card glass reveal" href="../ru/services/kontrol-dostupa.html">
+        <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><rect x="4" y="10.5" width="16" height="10" rx="2"/><path d="M7.5 10.5V7a4.5 4.5 0 0 1 9 0v3.5"/></svg></div>
+        <h3>Контроль доступа</h3>
+        <p>Умные замки, видеодомофоны и автоматика ворот в единой системе.</p>
+        <span class="more">Подробнее <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="M5 12h14"/><path d="m13 5 7 7-7 7"/></svg></span>
+      </a>
+      <a class="service-card glass reveal" href="../ru/services/set-i-wifi.html">
+        <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><rect x="4" y="4" width="6" height="6" rx="1.2"/><rect x="14" y="4" width="6" height="6" rx="1.2"/><rect x="9" y="14" width="6" height="6" rx="1.2"/><path d="M7 10v2a2 2 0 0 0 2 2"/><path d="M17 10v2a2 2 0 0 1-2 2"/></svg></div>
+        <h3>Сеть и Wi-Fi</h3>
+        <p>Надёжные проводные и беспроводные сети, правильно рассчитанные под камеры и умные устройства.</p>
+        <span class="more">Подробнее <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="M5 12h14"/><path d="m13 5 7 7-7 7"/></svg></span>
+      </a>
+      <a class="service-card glass reveal" href="../ru/services/ustanovka-home-assistant.html">
+        <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="M12 3 5 6v5.5c0 4.6 3 8 7 9.5 4-1.5 7-4.9 7-9.5V6Z"/><path d="m9 12 2 2 4-4"/></svg></div>
+        <h3>Локальная автоматизация</h3>
+        <p>Логика на базе Home Assistant, которая продолжает работать, даже если пропал интернет.</p>
+        <span class="more">Подробнее <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="M5 12h14"/><path d="m13 5 7 7-7 7"/></svg></span>
+      </a>
+      <a class="service-card glass reveal" href="../ru/services/zashchita-ot-protechek.html">
+        <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="M12 3s6 6.5 6 11a6 6 0 1 1-12 0c0-4.5 6-11 6-11Z"/></svg></div>
+        <h3>Защита от протечек и затопления</h3>
+        <p>Датчики воды с автоматическим перекрытием для кухонь, ванных и котельных.</p>
+        <span class="more">Подробнее <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="M5 12h14"/><path d="m13 5 7 7-7 7"/></svg></span>
+      </a>
+      <a class="service-card glass reveal" href="../ru/services/obsluzhivanie-i-podderzhka.html">
+        <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="M14.7 6.3a4 4 0 0 1-5.4 5.4L4 17l3 3 5.3-5.3a4 4 0 0 1 5.4-5.4l-3-3-3 3 2 2Z"/></svg></div>
+        <h3>Обслуживание и поддержка</h3>
+        <p>Постоянный мониторинг, обновление прошивок и приоритетная поддержка после установки.</p>
+        <span class="more">Подробнее <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="M5 12h14"/><path d="m13 5 7 7-7 7"/></svg></span>
+      </a>
+    </div>
+  </section>
+
+  <section class="section container">
+    <div class="why-grid">
+      <div>
+        <div class="eyebrow">Почему локально</div>
+        <h2>Почему стоит выбрать локальную открытую систему</h2>
+        <div class="why-list">
+          <div class="why-item"><span class="num">01</span><div><h3 class="why-title">Работает без интернета</h3><p>Основные автоматизации работают на локальном Home Assistant в вашем доме — без зависимости от серверов производителя.</p></div></div>
+          <div class="why-item"><span class="num">02</span><div><h3 class="why-title">Ваши данные остаются у вас</h3><p>Записи камер и логика автоматизации по умолчанию хранятся на вашем собственном оборудовании.</p></div></div>
+          <div class="why-item"><span class="num">03</span><div><h3 class="why-title">Никаких навязанных подписок</h3><p>Выбирайте устройства любого поддерживаемого бренда — вы не привязаны к приложению или тарифу одного производителя.</p></div></div>
+          <div class="why-item"><span class="num">04</span><div><h3 class="why-title">Растёт вместе с домом</h3><p>Добавляйте комнаты, камеры или автоматизации в любое время — система создана, чтобы расширяться, а не заменяться.</p></div></div>
+        </div>
+      </div>
+      <div class="why-visual glass">
+        <img src="../assets/img/why-local.svg" alt="Иллюстрация локального сервера Home Assistant" loading="lazy" width="640" height="520">
+      </div>
+    </div>
+  </section>
+
+  <section class="section-sm container">
+    <div class="region-teaser glass reveal">
+      <div>
+        <div class="eyebrow">Путеводитель по умному дому</div>
+        <h2>Что такое умный дом и зачем нужен Home Assistant?</h2>
+        <p>Для чего нужен умный дом, что такое Home Assistant и честное сравнение локальной системы с облачными сервисами производителей.</p>
+      </div>
+      <a class="btn btn-ghost" href="../ru/chto-takoe-umnyj-dom.html">Читать путеводитель <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="M5 12h14"/><path d="m13 5 7 7-7 7"/></svg></a>
+    </div>
+  </section>
+
+  <section class="section-sm container">
+    <div class="region-teaser glass reveal">
+      <div>
+        <div class="eyebrow">Ниш и окрестности</div>
+        <h2>Умный дом в Нише и окрестностях</h2>
+        <p>Мы работаем из Ниша — выезд на объект бесплатный, а поддержка после установки рядом. Для крупных проектов работаем по всей Сербии.</p>
+      </div>
+      <a class="btn btn-ghost" href="../ru/umnyj-dom-nis.html">Умный дом в Нише <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="M5 12h14"/><path d="m13 5 7 7-7 7"/></svg></a>
+    </div>
+  </section>
+
+  <section class="section container">
+    <div class="section-head">
+      <div class="eyebrow">В действии</div>
+      <h2>Несколько автоматизаций, которые мы делаем чаще всего</h2>
+      <p>Реальные цепочки логики из реальных установок — полный список на странице «Автоматизации».</p>
+    </div>
+    <div>
+      <div class="automation-block glass reveal">
+        <div class="automation-head">
+          <div>
+            <h3>Движение → Свет → Камера → Уведомление</h3>
+            <p>Ночью движение у входа включает свет на крыльце, запускает запись на ближайшей камере и отправляет push-уведомление на ваш телефон.</p>
+          </div>
+        </div>
+        <div class="automation-diagram">
+            
+            <div class="diagram-node">
+              <div class="node-circle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="M3 17c3-1 5-1 7 0s5 1 7 0"/><path d="M5 12c3-1.2 5-1.2 7 0s5 1.2 7 0"/><circle cx="12" cy="6" r="2.4"/></svg></div>
+              <span>Обнаружено движение</span>
+            </div>
+            <div class="diagram-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="M5 12h14"/><path d="m13 5 7 7-7 7"/></svg></div>
+            <div class="diagram-node">
+              <div class="node-circle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.3 1 2.3h6c0-1 .4-1.8 1-2.3A7 7 0 0 0 12 2Z"/></svg></div>
+              <span>Свет на крыльце включён</span>
+            </div>
+            <div class="diagram-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="M5 12h14"/><path d="m13 5 7 7-7 7"/></svg></div>
+            <div class="diagram-node">
+              <div class="node-circle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="M3 8a2 2 0 0 1 2-2h1.5l1-1.5h5l1 1.5H19a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/><circle cx="12" cy="13" r="3.5"/></svg></div>
+              <span>Камера пишет</span>
+            </div>
+            <div class="diagram-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="M5 12h14"/><path d="m13 5 7 7-7 7"/></svg></div>
+            <div class="diagram-node">
+              <div class="node-circle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="M6 9a6 6 0 0 1 12 0c0 4 1.5 5.5 1.5 5.5H4.5S6 13 6 9Z"/><path d="M10 18a2 2 0 0 0 4 0"/></svg></div>
+              <span>Push-уведомление</span>
+            </div>
+        </div>
+      </div>
+      <div class="automation-block glass reveal">
+        <div class="automation-head">
+          <div>
+            <h3>Дверь → Свет → Уведомление</h3>
+            <p>Открытие входной двери в тёмное время суток автоматически включает свет в прихожей и сообщает вам, что дверь открыли в ваше отсутствие.</p>
+          </div>
+        </div>
+        <div class="automation-diagram">
+            
+            <div class="diagram-node">
+              <div class="node-circle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><rect x="5" y="3" width="12" height="18" rx="1"/><circle cx="14" cy="12" r="1"/><path d="M17 3h2v18h-2"/></svg></div>
+              <span>Дверь открыта</span>
+            </div>
+            <div class="diagram-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="M5 12h14"/><path d="m13 5 7 7-7 7"/></svg></div>
+            <div class="diagram-node">
+              <div class="node-circle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.3 1 2.3h6c0-1 .4-1.8 1-2.3A7 7 0 0 0 12 2Z"/></svg></div>
+              <span>Свет в прихожей включён</span>
+            </div>
+            <div class="diagram-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="M5 12h14"/><path d="m13 5 7 7-7 7"/></svg></div>
+            <div class="diagram-node">
+              <div class="node-circle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="M6 9a6 6 0 0 1 12 0c0 4 1.5 5.5 1.5 5.5H4.5S6 13 6 9Z"/><path d="M10 18a2 2 0 0 0 4 0"/></svg></div>
+              <span>Уведомление отправлено</span>
+            </div>
+        </div>
+      </div>
+      <div class="automation-block glass reveal">
+        <div class="automation-head">
+          <div>
+            <h3>Дым → Сирена → Камера</h3>
+            <p>Датчик дыма мгновенно включает сирену, переводит ближайшие камеры в непрерывную запись и обзванивает список экстренных контактов.</p>
+          </div>
+        </div>
+        <div class="automation-diagram">
+            
+            <div class="diagram-node">
+              <div class="node-circle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="M12 2s5 5 5 10a5 5 0 1 1-10 0c0-1.3.6-2.4 1.3-3.4.4 1 1.2 1.6 2 1.2C9.7 7.4 10 4.6 12 2Z"/></svg></div>
+              <span>Обнаружен дым</span>
+            </div>
+            <div class="diagram-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="M5 12h14"/><path d="m13 5 7 7-7 7"/></svg></div>
+            <div class="diagram-node">
+              <div class="node-circle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="M12 3a6 6 0 0 0-6 6v3.5L4 15h16l-2-2.5V9a6 6 0 0 0-6-6Z"/><path d="M9.5 18a2.5 2.5 0 0 0 5 0"/></svg></div>
+              <span>Сирена включена</span>
+            </div>
+            <div class="diagram-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="M5 12h14"/><path d="m13 5 7 7-7 7"/></svg></div>
+            <div class="diagram-node">
+              <div class="node-circle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="M3 8a2 2 0 0 1 2-2h1.5l1-1.5h5l1 1.5H19a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/><circle cx="12" cy="13" r="3.5"/></svg></div>
+              <span>Камеры пишут</span>
+            </div>
+        </div>
+      </div>
+    </div>
+    <div style="text-align:center; margin-top:8px;">
+      <a href="../ru/automations.html" class="btn btn-ghost">Посмотреть все примеры автоматизации</a>
+    </div>
+  </section>
+
+  <section class="section container">
+    <div class="section-head center">
+      <div class="eyebrow">Цены</div>
+      <h2>Понятные пакеты</h2>
+      <p>Пакеты для типовых объектов с ценой «от» — итоговая стоимость зависит от выбранных устройств — а также полный прайс-лист для индивидуальных решений.</p>
+    </div>
+    <div class="grid grid-3">
+      <div class="package-card glass reveal">
+        
+        <div class="package-name">Starter</div>
+        <p class="package-desc">Первый шаг к умному дому — освещение и одна точка входа.</p>
+        <div class="package-price">
+          <span class="from">от</span>
+          <span class="amount">490 €</span>
+          <span class="period">/ единоразово</span>
+        </div>
+        <ul class="package-features">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>До 6 точек умного освещения</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>1 датчик движения</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>1 группа умных розеток</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>Настройка Home Assistant и мобильное приложение</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>Базовые автоматизации (до 3 сценариев)</span></li>
+        </ul>
+        <a href="../ru/contacts.html" class="btn btn-ghost btn-block">Выбрать пакет</a>
+      </div>
+      <div class="package-card glass reveal highlighted">
+        <span class="badge-popular">Самый популярный</span>
+        <div class="package-name">Home</div>
+        <p class="package-desc">Наш самый популярный пакет — автоматизация всего дома с видеонаблюдением.</p>
+        <div class="package-price">
+          <span class="from">от</span>
+          <span class="amount">1290 €</span>
+          <span class="period">/ единоразово</span>
+        </div>
+        <ul class="package-features">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>Всё из пакета Starter</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>До 4 камер с локальной записью</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>Автоматизация климата (до 3 зон)</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>Датчик протечки на кухне и в ванной</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>До 10 индивидуальных сценариев автоматизации</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>1 год удалённого мониторинга и поддержки</span></li>
+        </ul>
+        <a href="../ru/contacts.html" class="btn btn-primary btn-block">Выбрать пакет</a>
+      </div>
+      <div class="package-card glass reveal">
+        
+        <div class="package-name">Premium</div>
+        <p class="package-desc">Покрытие всего объекта — контроль доступа, до 8 камер и неограниченное число сценариев.</p>
+        <div class="package-price">
+          <span class="from">от</span>
+          <span class="amount">2690 €</span>
+          <span class="period">/ единоразово</span>
+        </div>
+        <ul class="package-features">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>Всё из пакета Home</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>До 8 камер + видеодомофон</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>Умные замки и автоматика ворот</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>Неограниченное число индивидуальных сценариев</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>Выделенный локальный сервер (без сторонних облаков)</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>2 года удалённого мониторинга и поддержки</span></li>
+        </ul>
+        <a href="../ru/contacts.html" class="btn btn-ghost btn-block">Выбрать пакет</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="container section-sm">
+    <div class="cta-band reveal">
+      <h2>Готовы к более тихому и умному дому?</h2>
+      <p>Расскажите нам о вашем объекте — в течение 48 часов мы подготовим бесплатное предложение без обязательств.</p>
+      <div class="cta-actions">
+        <a href="../ru/contacts.html" class="btn btn-primary">Запросить предложение</a>
+        <a href="mailto:nikvladimirovich2@gmail.com" class="btn btn-ghost">Написать на почту</a>
+        <a href="https://t.me/smarthome_soul" target="_blank" rel="noopener" class="btn btn-ghost">Написать в Telegram</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="container section-sm">
+    <div class="follow-card glass reveal">
+      <h3>Следите за нашими проектами</h3>
+      <p>Реальные установки, советы по Home Assistant и новости — присоединяйтесь к нам в соцсетях.</p>
+      <div class="follow-links">
+        <a class="btn btn-ghost" href="https://www.instagram.com/engineersmarthome?exln=YjV6dHF2bTl1ZHJ0" target="_blank" rel="noopener"><span class="btn-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1"/></svg></span><span>Instagram</span></a>
+        <a class="btn btn-ghost" href="https://t.me/smarthome_soul" target="_blank" rel="noopener"><span class="btn-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="m3 11.5 17-7-3 15-6-4.3-2.7 2.6-.6-4.3Z"/><path d="m8 13.7 9-7.4"/></svg></span><span>Telegram</span></a>
+        <a class="btn btn-ghost" href="https://fb.me/g/kBNzn8M65/JlnvYZSd?ref=share" target="_blank" rel="noopener"><span class="btn-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="M14 21v-7h2.4l.4-3H14V9c0-1 .3-1.7 1.8-1.7H17V4.6C16.6 4.5 15.6 4.4 14.5 4.4 12.1 4.4 10.5 5.9 10.5 8.6V11H8v3h2.5v7Z"/></svg></span><span>Группа в Facebook</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="../ru/" class="brand"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="M3 11.5 12 4l9 7.5"/><path d="M5 10v9a1 1 0 0 0 1 1h4v-6h4v6h4a1 1 0 0 0 1-1v-9"/></svg></span><span>Homely</span></a>
+        <p>Локальная интеграция умного дома и видеонаблюдения для домов и бизнеса по всей Сербии на открытых платформах вроде Home Assistant.</p>
+        <div class="social-row" style="margin-top:18px;">
+          <a class="icon-btn" href="https://www.instagram.com/engineersmarthome?exln=YjV6dHF2bTl1ZHJ0" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1"/></svg></a>
+          <a class="icon-btn" href="https://fb.me/g/kBNzn8M65/JlnvYZSd?ref=share" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="M14 21v-7h2.4l.4-3H14V9c0-1 .3-1.7 1.8-1.7H17V4.6C16.6 4.5 15.6 4.4 14.5 4.4 12.1 4.4 10.5 5.9 10.5 8.6V11H8v3h2.5v7Z"/></svg></a>
+          <a class="icon-btn" href="https://t.me/smarthome_soul" target="_blank" rel="noopener" aria-label="Telegram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="m3 11.5 17-7-3 15-6-4.3-2.7 2.6-.6-4.3Z"/><path d="m8 13.7 9-7.4"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Услуги</h4>
+        <ul>
+          <li><a href="../ru/services/umnoe-osveshchenie.html">Умное освещение</a></li>
+          <li><a href="../ru/services/videonablyudenie.html">Видеонаблюдение</a></li>
+          <li><a href="../ru/services/umnoe-otoplenie-i-klimat.html">Климат-контроль</a></li>
+          <li><a href="../ru/services/kontrol-dostupa.html">Контроль доступа</a></li>
+          <li><a href="../ru/services/set-i-wifi.html">Сеть и Wi-Fi</a></li>
+          <li><a href="../ru/services/ustanovka-home-assistant.html">Локальная автоматизация</a></li>
+          <li><a href="../ru/services/zashchita-ot-protechek.html">Защита от протечек и затопления</a></li>
+          <li><a href="../ru/services/obsluzhivanie-i-podderzhka.html">Обслуживание и поддержка</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Компания</h4>
+        <ul>
+          <li><a href="../ru/pricing.html">Цены</a></li>
+          <li><a href="../ru/automations.html">Автоматизации</a></li>
+          <li><a href="../ru/faq.html">Вопросы и ответы</a></li>
+          <li><a href="../ru/chto-takoe-umnyj-dom.html">Что такое умный дом</a></li>
+          <li><a href="../ru/umnyj-dom-nis.html">Умный дом в Нише</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Связаться с нами</h4>
+        <ul>
+          <li><a href="mailto:nikvladimirovich2@gmail.com">nikvladimirovich2@gmail.com</a></li>
+          <li><span>Ниш, Сербия</span></li>
+          <li><span>Пн–Сб, 09:00–19:00</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Homely. Все права защищены.</span>
+      <span class="mono" style="color:var(--text-faint);">Built with HTML5 · CSS3 · Vanilla JS</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-to-top" type="button" aria-label="Наверх"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></svg></button>
+
+<script src="../assets/js/main.js" defer></script>
+</body>
+</html>

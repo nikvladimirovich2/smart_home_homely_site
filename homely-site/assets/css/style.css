@@ -387,15 +387,6 @@ a.service-card:hover .more svg{ transform:translateX(3px); }
 .diagram-arrow{ display:flex; align-items:center; min-width:44px; color:var(--text-faint); position:relative; top:-24px; }
 .diagram-arrow svg{ width:100%; height:16px; }
 
-/* ---------- Testimonials ---------- */
-.testimonial-card{ padding:28px; display:flex; flex-direction:column; gap:16px; }
-.stars{ display:flex; gap:3px; color:var(--gold); }
-.stars svg{ width:15px; height:15px; }
-.testimonial-text{ font-size:.95rem; color:var(--text); }
-.testimonial-who{ display:flex; flex-direction:column; }
-.testimonial-who b{ font-size:.9rem; }
-.testimonial-who span{ font-size:.8rem; color:var(--text-faint); }
-
 /* ---------- FAQ ---------- */
 .faq-item{ border-bottom:1px solid var(--border); }
 .faq-q{

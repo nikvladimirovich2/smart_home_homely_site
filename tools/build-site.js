@@ -46,8 +46,10 @@ function loadData() {
 
 const { CONFIG, UI_STRINGS: UI, icon, PAGES_CONTENT: PC } = loadData();
 
-const LANGS = ["sr", "en"];
+const LANGS = ["sr", "en", "ru"];
 const DEFAULT_LANG = "sr";
+const HTML_LANG = { sr: "sr-Latn", en: "en", ru: "ru" };
+const OG_LOCALE = { sr: "sr_RS", en: "en_US", ru: "ru_RU" };
 const SITE_URL = CONFIG.seo.siteUrl.replace(/\/+$/, "");
 const BRAND = CONFIG.company.name;
 const YEAR = new Date().getFullYear();
@@ -66,7 +68,7 @@ const esc = (s) =>
 
 /** "35–60" + "€" → "35–60 €" (sr) / "€35–60" (en) */
 function money(currency, amount, lang) {
-  return lang === "sr" ? `${amount} ${currency}` : `${currency}${amount}`;
+  return lang === "en" ? `${currency}${amount}` : `${amount} ${currency}`;
 }
 
 /** Подстановка {{price:id}} и {{package:id}} из config.js */
@@ -164,10 +166,10 @@ const PAGE_404 = {
   key: "404",
   navKey: null,
   paths: { sr: "404.html" },
-  langLinks: { sr: "index.html", en: "en/index.html" },
+  langLinks: { sr: "index.html", en: "en/index.html", ru: "ru/index.html" },
   seo: {
     title: { sr: `404 — ${BRAND}`, en: `404 — ${BRAND}` },
-    description: { sr: UI.error404.lead.sr, en: UI.error404.lead.en }
+    description: { sr: UI.error404.lead.sr, en: UI.error404.lead.en, ru: UI.error404.lead.ru }
   },
   noindex: true,
   render: render404
@@ -372,7 +374,7 @@ ${alternates}
   }
 
   return `<!DOCTYPE html>
-<html lang="${lang === "sr" ? "sr-Latn" : "en"}">
+<html lang="${HTML_LANG[lang]}">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -383,8 +385,8 @@ ${verification ? `<meta name="google-site-verification" content="${esc(verificat
 <meta name="theme-color" content="#0A0D12">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="${esc(BRAND)}">
-<meta property="og:locale" content="${lang === "sr" ? "sr_RS" : "en_US"}">
-<meta property="og:locale:alternate" content="${lang === "sr" ? "en_US" : "sr_RS"}">
+<meta property="og:locale" content="${OG_LOCALE[lang]}">
+${LANGS.filter((l) => l !== lang).map((l) => `<meta property="og:locale:alternate" content="${OG_LOCALE[l]}">`).join("\n")}
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(description)}">
 <meta property="og:image" content="${esc(ogImage)}">
@@ -1099,6 +1101,7 @@ function render404(ctx) {
     <div class="cta-actions">
       <a href="${pageLink(ctx, PAGES.index)}" class="btn btn-primary">${ctx.tx(UI.error404.cta)}</a>
       <a href="${ctx.link(PAGES.index.paths.en)}" class="btn btn-ghost" lang="en">${esc(UI.error404.english.en)}</a>
+      <a href="${ctx.link(PAGES.index.paths.ru)}" class="btn btn-ghost" lang="ru">${esc(UI.error404.russian.ru)}</a>
       ${tg ? `<a href="${esc(tg)}" target="_blank" rel="noopener" class="btn btn-ghost">${ctx.tx(UI.error404.telegram)}</a>` : ""}
     </div>
   </section>`;
@@ -1159,7 +1162,7 @@ function buildRedirects(pages) {
 
 function main() {
   // Полностью сгенерированные папки — очищаем, чтобы не оставались старые страницы
-  ["en", "services"].forEach((dir) => fs.rmSync(path.join(SITE_DIR, dir), { recursive: true, force: true }));
+  ["en", "ru", "services"].forEach((dir) => fs.rmSync(path.join(SITE_DIR, dir), { recursive: true, force: true }));
 
   const indexable = [...Object.values(PAGES), ...SERVICE_PAGES];
   indexable.forEach((page) => LANGS.forEach((lang) => buildPage(page, lang)));
@@ -1171,9 +1174,9 @@ function main() {
 
   // Защита от опечаток: в латинском тексте не должно быть кириллицы
   const cyr = /[Ѐ-ӿ]/;
-  written.filter((f) => f.endsWith(".html")).forEach((f) => {
+  written.filter((f) => f.endsWith(".html") && !f.startsWith("ru/")).forEach((f) => {
     const html = fs.readFileSync(path.join(SITE_DIR, f), "utf8");
-    const m = html.match(new RegExp(`.{0,30}${cyr.source}.{0,30}`));
+    const m = html.replace(UI.error404.russian.ru, "").match(new RegExp(`.{0,30}${cyr.source}.{0,30}`));
     if (m) console.warn(`ВНИМАНИЕ: кириллица в ${f}: …${m[0]}…`);
   });
 
