@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>What is a smart home and Home Assistant — pros and cons vs cloud | Homely</title>
+<meta name="description" content="What a smart home is, what it's for and what Home Assistant is. An honest look at the pros and cons of a local system compared with cloud services.">
+<meta name="robots" content="index, follow">
+<meta name="google-site-verification" content="7iob2t19lpfKmrOElSlKmvdwsWTPRnaEz8b1yM8SKlc">
+<link rel="canonical" href="https://homely-smart.netlify.app/en/what-is-a-smart-home.html">
+<link rel="alternate" hreflang="sr" href="https://homely-smart.netlify.app/sta-je-pametna-kuca.html">
+<link rel="alternate" hreflang="en" href="https://homely-smart.netlify.app/en/what-is-a-smart-home.html">
+<link rel="alternate" hreflang="x-default" href="https://homely-smart.netlify.app/sta-je-pametna-kuca.html">
+<meta property="og:url" content="https://homely-smart.netlify.app/en/what-is-a-smart-home.html">
+<meta name="theme-color" content="#0A0D12">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Homely">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="sr_RS">
+<meta property="og:title" content="What is a smart home and Home Assistant — pros and cons vs cloud | Homely">
+<meta property="og:description" content="What a smart home is, what it's for and what Home Assistant is. An honest look at the pros and cons of a local system compared with cloud services.">
+<meta property="og:image" content="https://homely-smart.netlify.app/assets/img/og-cover.svg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg">
+<link rel="apple-touch-icon" href="../assets/icons/favicon.svg">
+<link rel="stylesheet" href="../assets/css/style.css">
+<script>(function(d){var r=d.documentElement,t="dark";r.classList.add("js");try{t=localStorage.getItem("homely_theme")||t}catch(e){}r.setAttribute("data-theme",t)})(document);</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "HomeAndConstructionBusiness",
+      "@id": "https://homely-smart.netlify.app/#business",
+      "name": "Homely",
+      "url": "https://homely-smart.netlify.app/",
+      "email": "nikvladimirovich2@gmail.com",
+      "description": "We design, install and support local, privacy-respecting smart home and CCTV systems for homes and businesses across Serbia — built on open standards like Home Assistant, not locked to one manufacturer's cloud.",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Niš",
+        "addressCountry": "RS"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Niš"
+        },
+        {
+          "@type": "Country",
+          "name": "Serbia"
+        }
+      ],
+      "sameAs": [
+        "https://www.instagram.com/engineersmarthome?exln=YjV6dHF2bTl1ZHJ0",
+        "https://fb.me/g/kBNzn8M65/JlnvYZSd?ref=share",
+        "https://t.me/smarthome_soul"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://homely-smart.netlify.app/en/what-is-a-smart-home.html#webpage",
+      "url": "https://homely-smart.netlify.app/en/what-is-a-smart-home.html",
+      "name": "What is a smart home and Home Assistant — pros and cons vs cloud | Homely",
+      "description": "What a smart home is, what it's for and what Home Assistant is. An honest look at the pros and cons of a local system compared with cloud services.",
+      "inLanguage": "en",
+      "about": {
+        "@id": "https://homely-smart.netlify.app/#business"
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body data-page="guide">
+
+<a class="skip-link" href="#main" style="position:absolute;left:-999px;">Skip to content</a>
+
+<header class="navbar">
+  <div class="container nav-inner">
+    <a href="../en/" class="brand">
+      <span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="M3 11.5 12 4l9 7.5"/><path d="M5 10v9a1 1 0 0 0 1 1h4v-6h4v6h4a1 1 0 0 0 1-1v-9"/></svg></span>
+      <span>Homely</span>
+    </a>
+    <nav class="nav-links">
+      <a href="../en/">Home</a>
+      <a href="../en/services.html">Services</a>
+      <a href="../en/pricing.html">Pricing</a>
+      <a href="../en/automations.html">Automations</a>
+      <a href="../en/faq.html">FAQ</a>
+      <a href="../en/contacts.html">Contact</a>
+      <a href="../en/contacts.html" class="nav-cta-mobile">Get a quote</a>
+    </nav>
+    <div class="nav-actions">
+      <div class="lang-switch" role="group" aria-label="Language"><a href="../sta-je-pametna-kuca.html" hreflang="sr" lang="sr">SR</a><a href="../en/what-is-a-smart-home.html" hreflang="en" lang="en" class="active" aria-current="true">EN</a></div>
+      <a class="icon-btn nav-social" href="https://www.instagram.com/engineersmarthome?exln=YjV6dHF2bTl1ZHJ0" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1"/></svg></a>
+      <a class="icon-btn nav-social" href="https://t.me/smarthome_soul" target="_blank" rel="noopener" aria-label="Telegram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="m3 11.5 17-7-3 15-6-4.3-2.7 2.6-.6-4.3Z"/><path d="m8 13.7 9-7.4"/></svg></a>
+      <button class="icon-btn" data-theme-toggle type="button" aria-label="Toggle theme"><span class="theme-ico theme-ico-sun"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M4.6 4.6l1.7 1.7M17.7 17.7l1.7 1.7M2.5 12h2.4M19.1 12h2.4M4.6 19.4l1.7-1.7M17.7 6.3l1.7-1.7"/></svg></span><span class="theme-ico theme-ico-moon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5Z"/></svg></span></button>
+      <a href="../en/contacts.html" class="btn btn-primary btn-sm">Get a quote</a>
+      <button class="icon-btn nav-toggle" type="button" aria-label="Menu"><span class="hamburger"><span></span><span></span><span></span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="page-hero container">
+    <div class="eyebrow">Smart home guide</div>
+    <h1>What is a smart home, and why Home Assistant</h1>
+    <p>A short, honest guide: what a smart home actually is, what it's for, what Home Assistant is, and where a local system is better — and worse — than manufacturers' cloud services.</p>
+    <div class="hero-cta" style="margin:28px 0 0;">
+      <a href="../en/contacts.html" class="btn btn-primary">Get a free consultation</a>
+    </div>
+  </section>
+
+  <section class="section container" style="padding-top:0;">
+    <div class="service-layout">
+      <div class="prose">
+        <h2>What is a smart home</h2>
+        <p>A smart home is a home where devices — lights, heating, locks, cameras, sensors, blinds, sockets — aren't separate, but connected into one system and able to work together. Instead of every device having its own switch or its own app, a single “brain” knows what's happening in the house and reacts to it.</p>
+        <p>The difference between a “smart device” and a “smart home” matters. A bulb you switch on from your phone is a smart device. A smart home is when the hallway light comes on by itself at night when a sensor detects motion, and the heating turns down when everyone has left.</p>
+
+        <h2>What a smart home is for</h2>
+        <p>Comfort: lights, blinds and air conditioning follow scenes (morning, movie, night) without manual control, and everything is available from one app or from an ordinary wall switch.</p>
+        <p>Savings: heating and A/C follow a schedule and who is actually home, a window left open in winter gets reported, and electricity use is tracked so you can see what consumes the most.</p>
+        <p>Safety: CCTV, motion and door sensors, smoke and water-leak detectors. The biggest value is an early warning — a phone alert before the water reaches your downstairs neighbour.</p>
+        <p>Remote control: checking that the door is locked, adjusting the heating before you get back from a trip, and an away mode that makes the house look occupied.</p>
+
+        <h2>What is Home Assistant</h2>
+        <p>Home Assistant is a free, open-source smart home platform. It runs on a small computer in your home (for example a mini PC or a Raspberry Pi) and ties devices from different manufacturers into one system with one app and one set of automations. It's developed by a large international community, and the project is owned by the non-profit Open Home Foundation.</p>
+        <p>It supports thousands of devices and more than two thousand integrations: Zigbee and Matter devices, Wi-Fi devices, cameras, smart locks, air conditioners, solar inverters and much more. That means you don't have to pick one manufacturer — we choose devices by need and price, not by which app happens to support them.</p>
+        <p>Automations are executed locally, on the box in your house. The internet is needed for remote access and weather forecasts, but not for a light to switch on.</p>
+
+        <h2>When the cloud makes sense, and when it doesn't</h2>
+        <p>Manufacturers' cloud services (apps such as Tuya Smart or Mi Home, Google Home, Alexa) are a good choice for a handful of devices: setup takes ten minutes, there's nothing to maintain, and for basic scenarios that's plenty.</p>
+        <p>The problems start when there are more devices, when they come from different manufacturers, or when the system needs to work reliably for years. Then you depend on someone else's servers: if the manufacturer changes the terms, introduces a subscription or shuts the service down, the devices you paid for stop working the way you bought them.</p>
+      </div>
+      <aside class="service-aside">
+        <div class="aside-card glass">
+          <h2 class="aside-title">In short</h2>
+          <ul class="check-list ">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>Smart home = devices connected into one system that reacts on its own.</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>It's for comfort, savings, safety and remote control.</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>Home Assistant is a free, open-source system that runs locally in your home.</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>A local system is more reliable and more private, but needs expert setup and maintenance.</span></li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section container">
+    <div class="section-head">
+      <div class="eyebrow">Comparison</div>
+      <h2>Home Assistant vs manufacturers' cloud services</h2>
+      <p>Neither approach is perfect. Here's what you gain and what you pay in each case.</p>
+    </div>
+    <div class="grid grid-2">
+      <div class="aside-card glass reveal">
+        <h3 class="aside-title">Home Assistant advantages</h3>
+          <ul class="check-list pros-list">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>Works without the internet — automations run inside your house.</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>Your data and camera footage stay with you, not on someone else's servers.</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>No mandatory subscriptions or per-device fees.</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>One system for devices from different manufacturers, with no lock-in to a single app.</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>Fast response — a command doesn't travel through a server in another country.</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>Far more flexible automations than manufacturers' apps allow.</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>Open source: the system doesn't disappear when a company changes its business model.</span></li>
+          </ul>
+      </div>
+      <div class="aside-card glass reveal">
+        <h3 class="aside-title">Home Assistant drawbacks</h3>
+          <ul class="check-list cons-list">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="m5 5 14 14"/><path d="m19 5-14 14"/></svg><span>Initial setup is more involved — it takes knowledge or a specialist.</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="m5 5 14 14"/><path d="m19 5-14 14"/></svg><span>You're responsible for the system: updates, backups and hardware.</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="m5 5 14 14"/><path d="m19 5-14 14"/></svg><span>It needs a dedicated device (mini PC or Raspberry Pi) running around the clock.</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="m5 5 14 14"/><path d="m19 5-14 14"/></svg><span>Remote access has to be set up (a VPN, or the paid Home Assistant Cloud option).</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="m5 5 14 14"/><path d="m19 5-14 14"/></svg><span>Updates occasionally change the behaviour of individual integrations.</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="m5 5 14 14"/><path d="m19 5-14 14"/></svg><span>Voice assistants and some manufacturer-specific features work less well or need extra configuration.</span></li>
+          </ul>
+      </div>
+    </div>
+    <div class="prose" style="margin-top:32px;">
+      <p>Cloud services are, of course, easier to start with: no extra device, no maintenance, and the manufacturer's app is usually polished. Their weaknesses are dependence on the internet and the manufacturer's servers, the chance that features become paid or the service is shut down, data privacy, and poor cooperation between different brands.</p>
+    </div>
+    <h3 class="table-title">Side by side</h3>
+    <div class="table-wrap">
+      <table class="compare-table">
+        <thead><tr><th scope="col">Criterion</th><th scope="col">Home Assistant (local)</th><th scope="col">Manufacturer cloud</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Works offline</th><td>Yes</td><td>Often not</td></tr>
+          <tr><th scope="row">Data privacy</th><td>Data stays with you</td><td>Data on the vendor's servers</td></tr>
+          <tr><th scope="row">Subscription</th><td>Not required</td><td>Possible, terms can change</td></tr>
+          <tr><th scope="row">Mixed brands</th><td>One system</td><td>Each brand has its own app</td></tr>
+          <tr><th scope="row">Automation flexibility</th><td>Very high</td><td>Limited by the app</td></tr>
+          <tr><th scope="row">Initial setup</th><td>Needs expertise</td><td>Simple</td></tr>
+          <tr><th scope="row">Maintenance</th><td>Updates and backups</td><td>Handled by the vendor</td></tr>
+          <tr><th scope="row">Longevity</th><td>Doesn't depend on one company</td><td>Depends on the vendor's decisions</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="prose" style="margin-top:24px;">
+      <p>That's why most of our work is exactly Home Assistant's weaker side: we do the initial setup and the ongoing maintenance, and you get a system that runs locally without worrying about updates.</p>
+    </div>
+  </section>
+
+  <section class="section-sm container">
+    <div class="section-head">
+      <h2>Frequently asked questions</h2>
+    </div>
+    <div style="max-width:820px;">
+      <div class="faq-item reveal">
+        <div class="faq-q"><span>Do I need a constant internet connection for a smart home?</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="M12 5v14"/><path d="M5 12h14"/></svg></div>
+        <div class="faq-a"><div class="faq-a-inner">Not with Home Assistant. Lights, heating, sensors and alarms run locally. The internet is only needed for things like remote access and weather forecasts.</div></div>
+      </div>
+      <div class="faq-item reveal">
+        <div class="faq-q"><span>Is Home Assistant free?</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="M12 5v14"/><path d="M5 12h14"/></svg></div>
+        <div class="faq-a"><div class="faq-a-inner">The software is free and open source. You pay for the device it runs on and, optionally, for Home Assistant Cloud for easy remote access. Our setup and maintenance work is billed according to the price list.</div></div>
+      </div>
+      <div class="faq-item reveal">
+        <div class="faq-q"><span>Can I keep my existing devices?</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="M12 5v14"/><path d="M5 12h14"/></svg></div>
+        <div class="faq-a"><div class="faq-a-inner">Most of the time, yes. Thanks to the large number of integrations, most smart devices can be added to the same system. Before quoting, we check what you already have and what's worth keeping.</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="container section-sm">
+    <div class="cta-band reveal">
+      <h2>Ready for a quieter, smarter home?</h2>
+      <p>Tell us about your property and we'll put together a free, no-obligation proposal within 48 hours.</p>
+      <div class="cta-actions">
+        <a href="../en/contacts.html" class="btn btn-primary">Request a proposal</a>
+        <a href="../en/pricing.html" class="btn btn-ghost">Pricing</a>
+        <a href="https://t.me/smarthome_soul" target="_blank" rel="noopener" class="btn btn-ghost">Message us on Telegram</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="container section-sm">
+    <div class="follow-card glass reveal">
+      <h3>Follow our projects</h3>
+      <p>Real installations, Home Assistant tips and updates — join us on social media.</p>
+      <div class="follow-links">
+        <a class="btn btn-ghost" href="https://www.instagram.com/engineersmarthome?exln=YjV6dHF2bTl1ZHJ0" target="_blank" rel="noopener"><span class="btn-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1"/></svg></span><span>Instagram</span></a>
+        <a class="btn btn-ghost" href="https://t.me/smarthome_soul" target="_blank" rel="noopener"><span class="btn-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="m3 11.5 17-7-3 15-6-4.3-2.7 2.6-.6-4.3Z"/><path d="m8 13.7 9-7.4"/></svg></span><span>Telegram</span></a>
+        <a class="btn btn-ghost" href="https://fb.me/g/kBNzn8M65/JlnvYZSd?ref=share" target="_blank" rel="noopener"><span class="btn-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="M14 21v-7h2.4l.4-3H14V9c0-1 .3-1.7 1.8-1.7H17V4.6C16.6 4.5 15.6 4.4 14.5 4.4 12.1 4.4 10.5 5.9 10.5 8.6V11H8v3h2.5v7Z"/></svg></span><span>Facebook group</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="../en/" class="brand"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="M3 11.5 12 4l9 7.5"/><path d="M5 10v9a1 1 0 0 0 1 1h4v-6h4v6h4a1 1 0 0 0 1-1v-9"/></svg></span><span>Homely</span></a>
+        <p>Local smart home and CCTV integration for homes and businesses across Serbia, built on open platforms like Home Assistant.</p>
+        <div class="social-row" style="margin-top:18px;">
+          <a class="icon-btn" href="https://www.instagram.com/engineersmarthome?exln=YjV6dHF2bTl1ZHJ0" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1"/></svg></a>
+          <a class="icon-btn" href="https://fb.me/g/kBNzn8M65/JlnvYZSd?ref=share" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="M14 21v-7h2.4l.4-3H14V9c0-1 .3-1.7 1.8-1.7H17V4.6C16.6 4.5 15.6 4.4 14.5 4.4 12.1 4.4 10.5 5.9 10.5 8.6V11H8v3h2.5v7Z"/></svg></a>
+          <a class="icon-btn" href="https://t.me/smarthome_soul" target="_blank" rel="noopener" aria-label="Telegram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="m3 11.5 17-7-3 15-6-4.3-2.7 2.6-.6-4.3Z"/><path d="m8 13.7 9-7.4"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="../en/services/smart-lighting.html">Smart lighting</a></li>
+          <li><a href="../en/services/cctv-video-surveillance.html">CCTV &amp; video surveillance</a></li>
+          <li><a href="../en/services/smart-heating-climate-control.html">Climate control</a></li>
+          <li><a href="../en/services/access-control.html">Access control</a></li>
+          <li><a href="../en/services/networking-wifi.html">Networking &amp; Wi-Fi</a></li>
+          <li><a href="../en/services/home-assistant-installation.html">Local-first automation</a></li>
+          <li><a href="../en/services/water-leak-protection.html">Leak &amp; flood protection</a></li>
+          <li><a href="../en/services/maintenance-support.html">Maintenance &amp; support</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="../en/pricing.html">Pricing</a></li>
+          <li><a href="../en/automations.html">Automations</a></li>
+          <li><a href="../en/faq.html">FAQ</a></li>
+          <li><a href="../en/what-is-a-smart-home.html">What is a smart home</a></li>
+          <li><a href="../en/smart-home-nis.html">Smart home Niš</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Get in touch</h4>
+        <ul>
+          <li><a href="mailto:nikvladimirovich2@gmail.com">nikvladimirovich2@gmail.com</a></li>
+          <li><span>Niš, Serbia</span></li>
+          <li><span>Mon–Sat, 09:00–19:00</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Homely. All rights reserved.</span>
+      <span class="mono" style="color:var(--text-faint);">Built with HTML5 · CSS3 · Vanilla JS</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-to-top" type="button" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class=""><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></svg></button>
+
+<script src="../assets/js/main.js" defer></script>
+</body>
+</html>
