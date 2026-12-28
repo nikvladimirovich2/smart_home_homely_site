@@ -259,21 +259,24 @@ const CONFIG = {
           "1 датчик движения",
           "1 группа умных розеток",
           "Настройка Home Assistant и мобильное приложение",
-          "Базовые автоматизации (до 3 сценариев)"
+          "Базовые автоматизации (до 3 сценариев)",
+          "Гарантия 2 недели"
         ],
         en: [
           "Up to 6 smart lighting points",
           "1 motion sensor",
           "1 smart plug group",
           "Home Assistant setup & mobile app",
-          "Basic automations (up to 3 scenarios)"
+          "Basic automations (up to 3 scenarios)",
+          "2-week warranty"
         ],
         sr: [
           "Do 6 tačaka pametnog osvetljenja",
           "1 senzor pokreta",
           "1 grupa pametnih utičnica",
           "Podešavanje Home Assistant-a i mobilne aplikacije",
-          "Osnovne automatizacije (do 3 scenarija)"
+          "Osnovne automatizacije (do 3 scenarija)",
+          "Garancija 2 nedelje"
         ]
       }
     },
@@ -400,7 +403,8 @@ const CONFIG = {
       items: [
         { id: "ha-base", name: { ru: "Базовая настройка Home Assistant", en: "Home Assistant base configuration", sr: "Osnovna konfiguracija Home Assistant-a" }, price: "150", currency: "€" },
         { id: "automation", name: { ru: "Индивидуальный сценарий автоматизации", en: "Custom automation scenario", sr: "Prilagođeni scenario automatizacije" }, price: "20–40", currency: "€" },
-        { id: "monitoring", name: { ru: "Ежемесячный удалённый мониторинг", en: "Monthly remote monitoring", sr: "Mesečni daljinski nadzor" }, price: "15", currency: "€" }
+        { id: "monitoring", name: { ru: "Ежемесячный удалённый мониторинг", en: "Monthly remote monitoring", sr: "Mesečni daljinski nadzor" }, price: "15", currency: "€" },
+        { id: "monitoring-plus", name: { ru: "Расширенная техподдержка, в месяц: мониторинг, ответ в течение рабочего дня, до 1 часа удалённых изменений", en: "Extended technical support, monthly: monitoring, reply within one business day, up to 1 hour of remote changes", sr: "Proširena tehnička podrška, mesečno: nadzor, odgovor u roku od jednog radnog dana, do 1 sat izmena na daljinu" }, price: "35", currency: "€" }
       ]
     }
   ],
@@ -538,9 +542,9 @@ const CONFIG = {
     {
       q: { ru: "Есть ли поддержка после установки?", en: "Do you offer support after installation?", sr: "Da li nudite podršku nakon instalacije?" },
       a: {
-        ru: "Да, в каждый пакет входит период поддержки с удалённым мониторингом и обновлением прошивок. Позже доступны расширенные планы поддержки.",
-        en: "Yes, every package includes a support period with remote monitoring and firmware updates. Extended support plans are available afterward.",
-        sr: "Da, svaki paket uključuje period podrške sa daljinskim nadzorom i ažuriranjem softvera. Nakon toga su dostupni prošireni planovi podrške."
+        ru: "Да. Пакет Home включает 1 год удалённого мониторинга и поддержки, Premium — 2 года. В Starter поддержка не входит, только гарантия 2 недели. Пакет технической поддержки можно подключить отдельно: базовый или расширенный, по желанию.",
+        en: "Yes. The Home package includes 1 year of remote monitoring and support, Premium 2 years. Starter includes no support, only a 2-week warranty. A technical support plan, basic or extended, can be added separately if you want it.",
+        sr: "Da. Paket Home uključuje 1 godinu daljinskog nadzora i podrške, Premium 2 godine. Starter ne uključuje podršku, samo garanciju od 2 nedelje. Paket tehničke podrške, osnovni ili prošireni, može se ugovoriti posebno, po želji."
       }
     },
     {

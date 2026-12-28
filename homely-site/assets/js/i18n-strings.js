@@ -39,6 +39,15 @@ const UI_STRINGS = {
       sr: ["Svetlo, grejanje i ventilacija prema radnom vremenu i prisustvu", "Merenje potrošnje po zonama pokazuje šta najviše troši", "Obaveštenje ako uređaji ostanu uključeni posle radnog vremena"]
     }
   },
+  supportTeaser: {
+    title: { ru: "Боитесь остаться один на один с системой без облака?", en: "Worried about being on your own without a cloud service?", sr: "Brinete da ćete bez clouda ostati sami sa sistemom?" },
+    text: {
+      ru: "Локальная система не значит «разбирайтесь сами». При необходимости подключаем пакет технической поддержки: следим за системой удалённо, устанавливаем обновления, проверяем резервные копии и помогаем, если что-то перестало работать. Поддержка не обязательна: система работает и без неё.",
+      en: "Local doesn't mean you're on your own. If you need it, we offer a technical support plan: we monitor the system remotely, install updates, check backups and help when something stops working. Support is optional: the system runs without it.",
+      sr: "Lokalni sistem ne znači da se snalazite sami. Po potrebi nudimo paket tehničke podrške: pratimo sistem na daljinu, instaliramo ažuriranja, proveravamo rezervne kopije i pomažemo kada nešto prestane da radi. Podrška nije obavezna: sistem radi i bez nje."
+    },
+    btn: { ru: "О поддержке", en: "About support", sr: "O podršci" }
+  },
   services: {
     eyebrow: { ru: "Чем мы занимаемся", en: "What we do", sr: "Šta radimo" },
     title: { ru: "Всё, что нужно вашему дому, — в одной системе", en: "Everything your home needs, one system", sr: "Sve što vašem domu treba, jedan sistem" },

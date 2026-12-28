@@ -931,6 +931,20 @@ const PAGES_CONTENT = {
           }
         },
         {
+          h: { sr: "Ako brinete zbog sistema bez clouda", ru: "Если пугает система без облака", en: "If a system without a cloud worries you" },
+          p: {
+            sr: [
+              "Lokalni sistem ne znači da se snalazite sami. Po potrebi ugovaramo paket tehničke podrške: osnovni ({{price:monitoring}} mesečno) obuhvata daljinski nadzor, proverena ažuriranja i kontrolu rezervnih kopija; prošireni ({{price:monitoring-plus}} mesečno) dodaje odgovor u roku od jednog radnog dana i do 1 sat izmena na daljinu. Izlasci na teren se naplaćuju posebno. Podrška nije obavezna."
+            ],
+            ru: [
+              "Локальная система не значит «разбирайтесь сами». При необходимости подключаем пакет технической поддержки: базовый ({{price:monitoring}} в месяц) — удалённый мониторинг, обновления после проверки и контроль резервных копий; расширенный ({{price:monitoring-plus}} в месяц) добавляет ответ в течение рабочего дня и до 1 часа удалённых изменений. Выезды оплачиваются отдельно. Поддержка не обязательна."
+            ],
+            en: [
+              "Local doesn't mean you're on your own. If you need it, we offer a technical support plan: basic ({{price:monitoring}} a month) covers remote monitoring, checked updates and backup control; extended ({{price:monitoring-plus}} a month) adds a reply within one business day and up to 1 hour of remote changes. On-site visits are billed separately. Support is optional."
+            ]
+          }
+        },
+        {
           h: { sr: "Kada nešto ne radi", ru: "Когда что-то перестало работать", en: "When something stops working" },
           p: {
             sr: [
@@ -985,15 +999,15 @@ const PAGES_CONTENT = {
           "System extensions when you need them"
         ]
       },
-      prices: ["monitoring"],
+      prices: ["monitoring", "monitoring-plus"],
       automations: [],
       faq: [
         {
           q: { sr: "Da li je podrška uključena u pakete?", ru: "Входит ли поддержка в пакеты?", en: "Is support included in the packages?" },
           a: {
-            sr: "Da. Paket Home uključuje godinu dana daljinskog nadzora i podrške, a paket Premium dve godine. Posle toga podrška može da se nastavi na mesečnom nivou.",
-            ru: "Да. Пакет Home включает один год удалённого мониторинга и поддержки, а пакет Premium — два года. После этого поддержку можно продолжить помесячно.",
-            en: "Yes. The Home package includes one year of remote monitoring and support, and the Premium package two years. After that, support can continue on a monthly basis."
+            sr: "Da. Paket Home uključuje godinu dana daljinskog nadzora i podrške, a paket Premium dve godine. Starter ne uključuje podršku, samo garanciju od 2 nedelje. Posle toga podrška može da se nastavi na mesečnom nivou.",
+            ru: "Да. Пакет Home включает один год удалённого мониторинга и поддержки, а пакет Premium — два года. В Starter поддержка не входит, только гарантия 2 недели. После этого поддержку можно продолжить помесячно.",
+            en: "Yes. The Home package includes one year of remote monitoring and support, and the Premium package two years. Starter includes no support, only a 2-week warranty. After that, support can continue on a monthly basis."
           }
         },
         {
@@ -1007,9 +1021,9 @@ const PAGES_CONTENT = {
         {
           q: { sr: "Koliko košta održavanje?", ru: "Сколько стоит обслуживание?", en: "How much does maintenance cost?" },
           a: {
-            sr: "Mesečni daljinski nadzor košta {{price:monitoring}}. Intervencije na licu mesta i proširenja dogovaramo posebno.",
-            ru: "Ежемесячный удалённый мониторинг стоит {{price:monitoring}}. Выезды на объект и расширения оцениваются отдельно.",
-            en: "Monthly remote monitoring costs {{price:monitoring}}. On-site visits and extensions are quoted separately."
+            sr: "Mesečni daljinski nadzor košta {{price:monitoring}}, proširena podrška {{price:monitoring-plus}}. Intervencije na licu mesta i proširenja dogovaramo posebno.",
+            ru: "Ежемесячный удалённый мониторинг стоит {{price:monitoring}}, расширенная поддержка — {{price:monitoring-plus}}. Выезды на объект и расширения оцениваются отдельно.",
+            en: "Monthly remote monitoring costs {{price:monitoring}}, extended support {{price:monitoring-plus}}. On-site visits and extensions are quoted separately."
           }
         }
       ]

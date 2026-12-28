@@ -657,6 +657,16 @@ function renderHome(ctx) {
   <section class="section-sm container">
     <div class="region-teaser glass reveal">
       <div>
+        <h2>${ctx.tx(UI.supportTeaser.title)}</h2>
+        <p>${ctx.tx(UI.supportTeaser.text)}</p>
+      </div>
+      <a href="${pageLink(ctx, SERVICE_PAGES.find((p) => p.service.id === "support"))}" class="btn btn-ghost">${ctx.tx(UI.supportTeaser.btn)}</a>
+    </div>
+  </section>
+
+  <section class="section-sm container">
+    <div class="region-teaser glass reveal">
+      <div>
         <div class="eyebrow">${ctx.tx(UI.guide.eyebrow)}</div>
         <h2>${ctx.tx(UI.guide.homeTitle)}</h2>
         <p>${ctx.tx(UI.guide.homeLead)}</p>
