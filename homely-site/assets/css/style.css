@@ -221,7 +221,8 @@ p{ color:var(--text-muted); }
 .nav-toggle.open .hamburger span:nth-child(3){ transform:translateY(-6px) rotate(-45deg); }
 
 /* ---------- Mobile nav drawer ---------- */
-@media (max-width: 900px){
+/* The full menu needs ~1155px (Russian labels), so it collapses below 1200px. */
+@media (max-width: 1199px){
   /* .navbar has backdrop-filter, which makes it the containing block for
      its position:fixed descendants — so "bottom:0" here resolved against
      .navbar's own 76px-tall box instead of the viewport, collapsing this
@@ -239,16 +240,18 @@ p{ color:var(--text-muted); }
   }
   .nav-links.open{ transform:translateY(0); opacity:1; pointer-events:auto; }
   .nav-links a{ padding:14px 16px; font-size:1.05rem; }
-  /* The navbar's own "Get a quote" button is hidden at this width (it was
-     overflowing the header) — .nav-cta-mobile restores it as the last item
-     inside the drawer instead, so the primary CTA stays reachable. */
+  .nav-toggle{ display:flex; }
+}
+
+/* On narrow screens the header "Get a quote" button doesn't fit either:
+   it moves into the drawer as the last item. */
+@media (max-width: 900px){
   .nav-links a.nav-cta-mobile{
     display:block; margin-top:10px; text-align:center;
     background:linear-gradient(135deg, var(--accent), #2fb583);
     color:#04140D; font-weight:600;
   }
   .nav-actions .btn{ display:none; }
-  .nav-toggle{ display:flex; }
 }
 
 /* ---------- Hero ---------- */

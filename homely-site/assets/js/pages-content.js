@@ -1005,9 +1005,9 @@ const PAGES_CONTENT = {
         {
           q: { sr: "Da li je podrška uključena u pakete?", ru: "Входит ли поддержка в пакеты?", en: "Is support included in the packages?" },
           a: {
-            sr: "Da. Paket Home uključuje godinu dana daljinskog nadzora i podrške, a paket Premium dve godine. Starter ne uključuje podršku, samo garanciju od 2 nedelje. Posle toga podrška može da se nastavi na mesečnom nivou.",
-            ru: "Да. Пакет Home включает один год удалённого мониторинга и поддержки, а пакет Premium — два года. В Starter поддержка не входит, только гарантия 2 недели. После этого поддержку можно продолжить помесячно.",
-            en: "Yes. The Home package includes one year of remote monitoring and support, and the Premium package two years. Starter includes no support, only a 2-week warranty. After that, support can continue on a monthly basis."
+            sr: "Da. Paket Home uključuje godinu dana daljinskog nadzora i podrške, a paket Premium dve godine. Starter ne uključuje podršku, samo 2 nedelje besplatnog otklanjanja kvarova posle instalacije: ako se nešto pokvari, popravićemo. To ne menja garanciju na opremu niti vaša zakonska prava. Posle toga podrška može da se nastavi na mesečnom nivou.",
+            ru: "Да. Пакет Home включает один год удалённого мониторинга и поддержки, а пакет Premium — два года. В Starter поддержка не входит, только 2 недели бесплатного устранения неполадок после установки: если что-то сломается, исправим. Это не отменяет гарантию на оборудование и ваши права по закону. После этого поддержку можно продолжить помесячно.",
+            en: "Yes. The Home package includes one year of remote monitoring and support, and the Premium package two years. Starter includes no support, only 2 weeks of free fixes after installation: if something breaks, we fix it. This does not replace the equipment warranty or your statutory rights. After that, support can continue on a monthly basis."
           }
         },
         {

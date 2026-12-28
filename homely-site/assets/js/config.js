@@ -260,7 +260,7 @@ const CONFIG = {
           "1 группа умных розеток",
           "Настройка Home Assistant и мобильное приложение",
           "Базовые автоматизации (до 3 сценариев)",
-          "Гарантия 2 недели"
+          "2 недели бесплатного устранения неполадок после установки"
         ],
         en: [
           "Up to 6 smart lighting points",
@@ -268,7 +268,7 @@ const CONFIG = {
           "1 smart plug group",
           "Home Assistant setup & mobile app",
           "Basic automations (up to 3 scenarios)",
-          "2-week warranty"
+          "2 weeks of free fixes after installation"
         ],
         sr: [
           "Do 6 tačaka pametnog osvetljenja",
@@ -276,7 +276,7 @@ const CONFIG = {
           "1 grupa pametnih utičnica",
           "Podešavanje Home Assistant-a i mobilne aplikacije",
           "Osnovne automatizacije (do 3 scenarija)",
-          "Garancija 2 nedelje"
+          "2 nedelje besplatnog otklanjanja kvarova posle instalacije"
         ]
       }
     },
@@ -542,9 +542,9 @@ const CONFIG = {
     {
       q: { ru: "Есть ли поддержка после установки?", en: "Do you offer support after installation?", sr: "Da li nudite podršku nakon instalacije?" },
       a: {
-        ru: "Да. Пакет Home включает 1 год удалённого мониторинга и поддержки, Premium — 2 года. В Starter поддержка не входит, только гарантия 2 недели. Пакет технической поддержки можно подключить отдельно: базовый или расширенный, по желанию.",
-        en: "Yes. The Home package includes 1 year of remote monitoring and support, Premium 2 years. Starter includes no support, only a 2-week warranty. A technical support plan, basic or extended, can be added separately if you want it.",
-        sr: "Da. Paket Home uključuje 1 godinu daljinskog nadzora i podrške, Premium 2 godine. Starter ne uključuje podršku, samo garanciju od 2 nedelje. Paket tehničke podrške, osnovni ili prošireni, može se ugovoriti posebno, po želji."
+        ru: "Да. Пакет Home включает 1 год удалённого мониторинга и поддержки, Premium — 2 года. В Starter поддержка не входит, только 2 недели бесплатного устранения неполадок после установки: если что-то сломается, исправим. Это не отменяет гарантию на оборудование и ваши права по закону. Пакет технической поддержки можно подключить отдельно: базовый или расширенный, по желанию.",
+        en: "Yes. The Home package includes 1 year of remote monitoring and support, Premium 2 years. Starter includes no support, only 2 weeks of free fixes after installation: if something breaks, we fix it. This does not replace the equipment warranty or your statutory rights. A technical support plan, basic or extended, can be added separately if you want it.",
+        sr: "Da. Paket Home uključuje 1 godinu daljinskog nadzora i podrške, Premium 2 godine. Starter ne uključuje podršku, samo 2 nedelje besplatnog otklanjanja kvarova posle instalacije: ako se nešto pokvari, popravićemo. To ne menja garanciju na opremu niti vaša zakonska prava. Paket tehničke podrške, osnovni ili prošireni, može se ugovoriti posebno, po želji."
       }
     },
     {
