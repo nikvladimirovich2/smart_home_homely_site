@@ -619,6 +619,19 @@ function renderHome(ctx) {
 
   <section class="section container">
     <div class="section-head">
+      <h2>${ctx.tx(UI.audience.title)}</h2>
+    </div>
+    <div class="grid grid-2">${["home", "biz"].map((k) => `
+      <div class="glass audience-card reveal">
+        <h3>${ctx.tx(UI.audience[`${k}Title`])}</h3>
+        <ul class="check-list">${ctx.t(UI.audience[`${k}Items`]).map((i) => `<li>${icon("check")}<span>${esc(i)}</span></li>`).join("")}</ul>
+        <a href="${pageLink(ctx, PAGES.contacts)}" class="btn btn-ghost">${ctx.tx(UI.nav.ctaBtn)}</a>
+      </div>`).join("")}
+    </div>
+  </section>
+
+  <section class="section container">
+    <div class="section-head">
       <div class="eyebrow">${ctx.tx(UI.services.eyebrow)}</div>
       <h2>${ctx.tx(UI.services.title)}</h2>
       <p>${ctx.tx(UI.services.lead)}</p>

@@ -552,3 +552,7 @@ img[loading="lazy"]{ background:var(--surface); }
   .cta-band{ padding:44px 24px; }
   .automation-diagram{ flex-wrap:nowrap; }
 }
+
+.audience-card{ padding:28px; display:flex; flex-direction:column; gap:18px; align-items:flex-start; }
+.audience-card h3{ font-size:1.2rem; }
+.audience-card .btn{ margin-top:auto; }

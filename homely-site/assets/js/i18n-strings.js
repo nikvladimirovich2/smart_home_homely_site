@@ -24,6 +24,21 @@ const UI_STRINGS = {
   brandStrip: {
     label: { ru: "Работаем с оборудованием, которому вы доверяете", en: "Works with the hardware you already trust", sr: "Radi sa hardverom kom već verujete" }
   },
+  audience: {
+    title: { ru: "Для дома и для бизнеса разные задачи", en: "Homes and businesses need different things", sr: "Dom i firma imaju različite potrebe" },
+    homeTitle: { ru: "Квартиры и дома: безопасность и комфорт", en: "Apartments and houses: security and comfort", sr: "Stanovi i kuće: bezbednost i komfor" },
+    homeItems: {
+      ru: ["Камеры и датчики с уведомлениями на телефон", "Раннее предупреждение о протечке и дыме", "Свет и климат по вашим сценариям"],
+      en: ["Cameras and sensors with phone alerts", "Early warning of leaks and smoke", "Lighting and climate that follow your routine"],
+      sr: ["Kamere i senzori sa obaveštenjima na telefon", "Rano upozorenje na curenje vode i dim", "Svetlo i klima po vašim navikama"]
+    },
+    bizTitle: { ru: "Склады, рестораны, офисы: экономия электроэнергии", en: "Warehouses, restaurants, offices: lower electricity use", sr: "Magacini, restorani, kancelarije: ušteda struje" },
+    bizItems: {
+      ru: ["Свет, отопление и вентиляция по часам работы и присутствию", "Учёт расхода по зонам: видно, что потребляет больше всего", "Оповещение, если оборудование осталось включённым после смены"],
+      en: ["Lighting, heating and ventilation follow opening hours and presence", "Consumption metering by zone shows what uses the most", "An alert if equipment is left on after closing"],
+      sr: ["Svetlo, grejanje i ventilacija prema radnom vremenu i prisustvu", "Merenje potrošnje po zonama pokazuje šta najviše troši", "Obaveštenje ako uređaji ostanu uključeni posle radnog vremena"]
+    }
+  },
   services: {
     eyebrow: { ru: "Чем мы занимаемся", en: "What we do", sr: "Šta radimo" },
     title: { ru: "Всё, что нужно вашему дому, — в одной системе", en: "Everything your home needs, one system", sr: "Sve što vašem domu treba, jedan sistem" },
