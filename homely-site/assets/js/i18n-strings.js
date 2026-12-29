@@ -155,6 +155,15 @@ const UI_STRINGS = {
     getInTouch: { ru: "Связаться с нами", en: "Get in touch", sr: "Kontakt" },
     rights: { ru: "Все права защищены.", en: "All rights reserved.", sr: "Sva prava zadržana." }
   },
+  disclaimer: {
+    title: { ru: "Информация и цены предварительные", en: "Information and prices are preliminary", sr: "Informacije i cene su okvirne" },
+    text: {
+      ru: "Все данные и цены на сайте представлены для ознакомления и не являются окончательными. Окончательные данные и цены уточняйте через указанные контакты.",
+      en: "All information and prices on this website are for reference only and are not final. Please contact us using the details provided to confirm final information and prices.",
+      sr: "Svi podaci i cene na sajtu su informativnog karaktera i nisu konačni. Za konačne podatke i cene obratite nam se putem navedenih kontakata."
+    },
+    link: { ru: "Связаться с нами", en: "Contact us", sr: "Kontaktirajte nas" }
+  },
   error404: {
     eyebrow: { ru: "404", en: "404", sr: "404" },
     title: { ru: "Эта страница ушла офлайн", en: "This page went offline", sr: "Ova stranica je van mreže" },
@@ -167,7 +176,6 @@ const UI_STRINGS = {
   servicePage: {
     includesTitle: { ru: "Что входит", en: "What's included", sr: "Šta je uključeno" },
     pricesTitle: { ru: "Типичные цены", en: "Typical prices", sr: "Okvirne cene" },
-    pricesNote: { ru: "Цены ориентировочные — итоговая стоимость зависит от устройств и объекта.", en: "Indicative prices — the final cost depends on the devices and the property.", sr: "Cene su okvirne — konačna cena zavisi od izabranih uređaja i objekta." },
     pricesLink: { ru: "Посмотреть полный прайс-лист", en: "See the full price list", sr: "Pogledajte pun cenovnik" },
     automationsTitle: { ru: "Примеры того, что можно сделать", en: "Examples of what it can do", sr: "Primeri šta sve može" },
     faqTitle: { ru: "Частые вопросы", en: "Frequently asked questions", sr: "Česta pitanja" },

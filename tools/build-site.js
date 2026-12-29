@@ -288,6 +288,7 @@ function footer(ctx) {
         </ul>
       </div>
     </div>
+    <p class="footer-disclaimer" data-nosnippet>${ctx.tx(UI.disclaimer.text)}</p>
     <div class="footer-bottom">
       <span>&copy; ${YEAR} ${esc(BRAND)}. ${ctx.tx(UI.footer.rights)}</span>
       <span class="mono" style="color:var(--text-faint);">Built with HTML5 · CSS3 · Vanilla JS</span>
@@ -504,6 +505,18 @@ function faqItems(ctx, list) {
   ).join("");
 }
 
+/** Заметная пометка: данные и цены на сайте предварительные */
+function disclaimerNote(ctx) {
+  return `
+    <div class="disclaimer" role="note">
+      ${icon("info")}
+      <div>
+        <strong>${ctx.tx(UI.disclaimer.title)}</strong>
+        <p>${ctx.tx(UI.disclaimer.text)} <a href="${pageLink(ctx, PAGES.contacts)}">${ctx.tx(UI.disclaimer.link)}</a></p>
+      </div>
+    </div>`;
+}
+
 function pageHero(ctx, { eyebrow, title, lead, before = "", after = "" }) {
   return `
   <section class="page-hero container">
@@ -704,7 +717,7 @@ function renderHome(ctx) {
       <div class="eyebrow">${ctx.tx(UI.pricingHome.eyebrow)}</div>
       <h2>${ctx.tx(UI.pricingHome.title)}</h2>
       <p>${ctx.tx(UI.pricingHome.lead)}</p>
-    </div>
+    </div>${disclaimerNote(ctx)}
     <div class="grid grid-3">${packageCards(ctx)}
     </div>
   </section>
@@ -750,7 +763,7 @@ function renderPricing(ctx) {
     lead: ctx.tx(UI.pricingPage.lead)
   })}
 
-  <section class="section container" style="padding-top:0;">
+  <section class="section container" style="padding-top:0;">${disclaimerNote(ctx)}
     <div class="grid grid-3">${packageCards(ctx)}
     </div>
   </section>
@@ -923,8 +936,8 @@ function renderServiceDetail(ctx, page) {
 
   const pricesCard = prices ? `
         <div class="aside-card glass">
-          <h2 class="aside-title">${ctx.tx(UI.servicePage.pricesTitle)}</h2>${prices}
-          <p class="aside-note">${ctx.tx(UI.servicePage.pricesNote)} <a href="${pageLink(ctx, PAGES.pricing)}">${ctx.tx(UI.servicePage.pricesLink)} →</a></p>
+          <h2 class="aside-title">${ctx.tx(UI.servicePage.pricesTitle)}</h2>${prices}${disclaimerNote(ctx)}
+          <p class="aside-note"><a href="${pageLink(ctx, PAGES.pricing)}">${ctx.tx(UI.servicePage.pricesLink)} →</a></p>
         </div>` : "";
 
   const autoList = (content.automations || []).map((id) => {

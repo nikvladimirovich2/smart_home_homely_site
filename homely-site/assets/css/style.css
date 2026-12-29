@@ -360,6 +360,19 @@ a.service-card:hover .more svg{ transform:translateX(3px); }
 .package-features li{ display:flex; align-items:flex-start; gap:10px; font-size:.88rem; color:var(--text-muted); }
 .package-features svg{ width:16px; height:16px; min-width:16px; color:var(--accent); margin-top:3px; }
 
+/* ---------- Disclaimer (preliminary data and prices) ---------- */
+.disclaimer{
+  display:flex; align-items:flex-start; gap:14px; padding:18px 22px; margin-bottom:40px;
+  border:1px solid var(--gold); border-radius:var(--radius); background:var(--gold-dim);
+}
+.disclaimer svg{ width:22px; height:22px; min-width:22px; color:var(--gold); margin-top:2px; }
+.disclaimer strong{ display:block; margin-bottom:4px; color:var(--text); }
+.disclaimer p{ font-size:.92rem; color:var(--text); }
+.disclaimer a{ font-weight:600; text-decoration:underline; text-underline-offset:3px; }
+[data-theme="light"] .disclaimer svg{ color:#8A5A00; }
+.aside-card .disclaimer{ padding:14px; gap:10px; margin:18px 0 0; }
+.aside-card .disclaimer p{ font-size:.86rem; }
+
 /* ---------- Price list table ---------- */
 .price-category{ margin-bottom:44px; }
 .price-category h3{ margin-bottom:18px; display:flex; align-items:center; gap:10px; }
@@ -446,6 +459,7 @@ footer{ border-top:1px solid var(--border); padding:64px 0 32px; margin-top:60px
 .footer-col a{ font-size:.9rem; color:var(--text-muted); transition:color .2s; }
 .footer-col span{ font-size:.9rem; color:var(--text-muted); }
 .footer-col a:hover{ color:var(--text); }
+.footer-disclaimer{ font-size:.86rem; color:var(--text-muted); max-width:90ch; margin-bottom:28px; }
 .footer-bottom{ display:flex; justify-content:space-between; align-items:center; padding-top:28px; border-top:1px solid var(--border); flex-wrap:wrap; gap:14px; }
 .footer-bottom span{ font-size:.82rem; color:var(--text-faint); }
 .footer-social{ display:flex; gap:10px; }
